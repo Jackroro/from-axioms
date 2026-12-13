@@ -1,6 +1,6 @@
-[中文](01-%E7%BB%8F%E6%B5%8E.md) | [English](01-economics.en.md)
+[中文](02-%E7%BB%8F%E6%B5%8E.md) | [English](02-economics.en.md)
 
-# 01 Economics
+# 02 Economics
 
 ## Definition
 
