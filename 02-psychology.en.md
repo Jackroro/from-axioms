@@ -1,6 +1,6 @@
 [中文](02-%E5%BF%83%E7%90%86.md) | [English](02-psychology.en.md)
 
-# Psychology
+# 02 Psychology
 
 ## Definition
 

@@ -18,7 +18,7 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 <details>
 <summary><strong>Contents</strong></summary>
 
-- [Economics](#economics)
+- [01 Economics](#01-economics)
   - [Definition](#definition)
   - [Inducing the Axioms](#inducing-the-axioms)
     - [Why: Why Produce?](#why-why-produce)
@@ -35,7 +35,7 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
   - [Solutions](#solutions)
   - [Boundaries](#boundaries)
   - [In One Sentence](#in-one-sentence)
-- [Psychology](#psychology)
+- [02 Psychology](#02-psychology)
   - [Definition](#definition-1)
   - [Inducing the Axioms](#inducing-the-axioms-1)
     - [Why: Why People Act](#why-why-people-act)
@@ -55,7 +55,7 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 
 </details>
 
-## Economics
+## 01 Economics
 
 ### Definition
 
@@ -163,7 +163,7 @@ This system explains direction, not quantities or timing. Exactly how much price
 
 The economy does not lack production; it lacks someone to consume after production. If the cycle connects, the economy lives; if it does not, the more production, the greater the waste.
 
-## Psychology
+## 02 Psychology
 
 ### Definition
 
