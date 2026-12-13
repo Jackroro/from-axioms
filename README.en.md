@@ -2,7 +2,7 @@
 
 # From Axioms
 
-Solving problems with first-principles thinking: think through the causes of a problem, induce axioms from phenomena, deduce theorems from axioms, find the laws, predict the future, and solve the problem. Currently: 01 Psychological Problems, 02 Economic Problems.
+Solving problems with first-principles thinking: think through the causes of a problem, induce axioms from phenomena, deduce theorems from axioms, find the laws, predict the future, and solve the problem.
 
 > **All laws exist to predict the future and solve problems.**
 
