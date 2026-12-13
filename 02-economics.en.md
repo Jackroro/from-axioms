@@ -2,6 +2,12 @@
 
 # 02 Economics
 
+| Axiom | Statement |
+| :---: | :---: |
+| Axiom 1 | The purpose of production is consumption |
+| Axiom 2 | Resources are finite, and the world is random |
+| Axiom 3 | Money is a ledger, that is, an IOU |
+
 ## Definition
 
 > **Economics is the process by which finite resources become consumption, and the allocation of who gets that consumption along the way.**
