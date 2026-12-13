@@ -4,17 +4,17 @@
 
 **The economy does not lack production; it lacks someone to consume after production. When the cycle connects, the economy lives; when it does not, more production means more waste.**
 
-| Axiom | Statement |
-| :---: | :--- |
-| Axiom 1 | The purpose of production is consumption |
-| Axiom 2 | Resources are finite, and the world is random |
-| Axiom 3 | Money is a ledger, that is, an IOU |
-
 ## 1 Definition
 
 **Economics is the process by which finite resources become consumption, and the allocation of who receives that consumption.**
 
 ## 2 Axioms
+
+| Axiom | Statement |
+| :---: | :--- |
+| Axiom 1 | The purpose of production is consumption |
+| Axiom 2 | Resources are finite, and the world is random |
+| Axiom 3 | Money is a ledger, that is, an IOU |
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. First induce axioms upward from phenomena, then deduce downward from the axioms.
 

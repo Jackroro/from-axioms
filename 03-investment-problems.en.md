@@ -4,17 +4,17 @@
 
 **Everyone invests to make money, buying is for getting more money later, and price is decided by the number and quality of the consensus group. Before buying, first find who will pay; if you cannot find them, you are the one who pays.**
 
-| Axiom | Statement |
-| :---: | :--- |
-| Axiom 1 | Everyone invests to make money |
-| Axiom 2 | Buying is for getting more money later |
-| Axiom 3 | Consensus decides price, and consensus is decided by the number and quality of people |
-
 ## 1 Definition
 
 **Investment is putting out money now to buy something, in order to get more money later.**
 
 ## 2 Axioms
+
+| Axiom | Statement |
+| :---: | :--- |
+| Axiom 1 | Everyone invests to make money |
+| Axiom 2 | Buying is for getting more money later |
+| Axiom 3 | Consensus decides price, and consensus is decided by the number and quality of people |
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. First induce axioms upward from phenomena, then deduce downward from the axioms.
 

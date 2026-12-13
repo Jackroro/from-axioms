@@ -48,17 +48,17 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 
 **People love only themselves, and what they love is the true self. Becoming yourself is not a slogan but human nature: the false self is responsible for survival, the true self for happiness, and feelings settle the account in the end.**
 
-| Axiom | Statement |
-| :---: | :--- |
-| Axiom 1 | People love only themselves |
-| Axiom 2 | Resources are finite, and the world is random |
-| Axiom 3 | The true self and the false self settle in feelings |
-
 ### 1 Definition
 
 **Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
 
 ### 2 Axioms
+
+| Axiom | Statement |
+| :---: | :--- |
+| Axiom 1 | People love only themselves |
+| Axiom 2 | Resources are finite, and the world is random |
+| Axiom 3 | The true self and the false self settle in feelings |
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. First induce axioms upward from phenomena, then deduce downward from the axioms.
 
@@ -257,17 +257,17 @@ The theorems of this system are tendencies, not iron laws; training and environm
 
 **The economy does not lack production; it lacks someone to consume after production. When the cycle connects, the economy lives; when it does not, more production means more waste.**
 
-| Axiom | Statement |
-| :---: | :--- |
-| Axiom 1 | The purpose of production is consumption |
-| Axiom 2 | Resources are finite, and the world is random |
-| Axiom 3 | Money is a ledger, that is, an IOU |
-
 ### 1 Definition
 
 **Economics is the process by which finite resources become consumption, and the allocation of who receives that consumption.**
 
 ### 2 Axioms
+
+| Axiom | Statement |
+| :---: | :--- |
+| Axiom 1 | The purpose of production is consumption |
+| Axiom 2 | Resources are finite, and the world is random |
+| Axiom 3 | Money is a ledger, that is, an IOU |
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. First induce axioms upward from phenomena, then deduce downward from the axioms.
 
@@ -476,17 +476,17 @@ Author's view: commerce is the greatest charity. Firms obtain income by first sa
 
 **Everyone invests to make money, buying is for getting more money later, and price is decided by the number and quality of the consensus group. Before buying, first find who will pay; if you cannot find them, you are the one who pays.**
 
-| Axiom | Statement |
-| :---: | :--- |
-| Axiom 1 | Everyone invests to make money |
-| Axiom 2 | Buying is for getting more money later |
-| Axiom 3 | Consensus decides price, and consensus is decided by the number and quality of people |
-
 ### 1 Definition
 
 **Investment is putting out money now to buy something, in order to get more money later.**
 
 ### 2 Axioms
+
+| Axiom | Statement |
+| :---: | :--- |
+| Axiom 1 | Everyone invests to make money |
+| Axiom 2 | Buying is for getting more money later |
+| Axiom 3 | Consensus decides price, and consensus is decided by the number and quality of people |
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. First induce axioms upward from phenomena, then deduce downward from the axioms.
 
