@@ -50,6 +50,13 @@ Division of labor and exchange raise a new problem: I deliver consumption today,
 
 Money itself is not consumption; it is a ledger recording who has delivered consumption and who still has the right to claim consumption. Earning is recording an entry after delivering consumption; spending is canceling an entry when claiming consumption; savings are unredeemed claims; borrowing is claiming future consumption early. However large the numbers in the ledger, if resources and consumption have not changed, the economy has not changed.
 
+**Auxiliary premises** (not axioms; stated explicitly where a theorem depends on them):
+
+- Everything is energy; production only changes form (Axiom 1)
+- People's abilities differ (division of labor and exchange)
+- The records in the ledger are recognized and enforced by society (Theorem 4)
+- The borrower must ultimately repay with new claims (Theorem 5)
+
 ## 3 Theorems
 
 ### Theorem 1: Production That Is Never Consumed in the End Is Waste
@@ -104,18 +111,18 @@ By Axiom 3, borrowing is claiming consumption early. By Axiom 2, the world is ra
 
 **For organizations**
 
-1. Before investing, write down: who will consume, how soon it can be seen, and when to stop if it falls short.
-2. Before stimulating consumption, check whether resources are idle. When idle there is room; when fully used, it mainly pushes up prices or crowds out others.
+1. Before investing, write down: who will consume, how soon it can be seen, and when to stop if it falls short. (Theorem 1)
+2. Before stimulating consumption, check whether resources are idle. When idle there is room; when fully used, it mainly pushes up prices or crowds out others. (Theorem 2)
 
 **For firms**
 
-1. First verify in small batches that someone will pay, then expand production.
-2. Verify by repeat purchases, payment collection, and voluntary payment, not by output.
+1. First verify in small batches that someone will pay, then expand production. (Theorem 3)
+2. Verify by repeat purchases, payment collection, and voluntary payment, not by output. (Theorem 3)
 
 **For individuals**
 
-1. To raise income, first find out who is willing to pay for what you do.
-2. Before borrowing, ask: which future income repays this, and what if that income falls through?
+1. To raise income, first find out who is willing to pay for what you do. (Theorem 3)
+2. Before borrowing, ask: which future income repays this, and what if that income falls through? (Theorem 5)
 
 ## Boundaries
 

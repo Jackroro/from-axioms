@@ -17,6 +17,8 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 3. **Audit**: Check every theorem to see whether it uses the axioms or smuggles in a new premise. New premises must be stated explicitly, or the claim is downgraded to a reflection.
 4. **Application**: Use theorems to explain phenomena, predict the future, and propose solutions.
 
+Prediction record: [predictions.en.md](predictions.en.md)
+
 <details>
 <summary><strong>Contents</strong></summary>
 
@@ -80,6 +82,12 @@ A person's relationship with themselves is the relationship between the true sel
 Acting from the true self, a person is happy, subconscious and surface aligned. Acting from the false self, a person may appear happy, having gained recognition and safety, but the subconscious is not happy; the account is recorded in feelings. Feelings are the ledger: recognition earned by the false self cannot deceive the true self's settlement. The longer the conflict, the greater the internal friction; when the ledger can no longer bear it, a person collapses, rebels, or wakes up and returns to the true self.
 
 Recognition criterion: what one still wants to do with nobody watching, no recognition, and no reward comes from the true self; what one does only for recognition and safety comes from the false self. Judge by this criterion first, then look at the feeling settlement; do not infer backward from happiness.
+
+**Auxiliary premises** (not axioms; stated explicitly where a theorem depends on them):
+
+- People usually do not notice that their information is incomplete (Theorem 2)
+- Imagining the future also produces present feelings (Theorem 3)
+- The good feelings brought by recognition fade and need new recognition to replenish them (Theorem 6)
 
 ### 3 Theorems
 
@@ -147,18 +155,18 @@ By Axiom 3, the false self exchanges through recognition, while the true self se
 
 **For oneself**
 
-1. Make good behavior easy to start: keep the book at hand, require only the first five minutes.
-2. Add friction to bad behavior: put the phone in another room.
-3. When disappointed, write down the original expectation and the actual result, then judge whether the expectation should change.
-4. Before setting a goal, ask: if nobody knew, would I still want to do this?
+1. Make good behavior easy to start: keep the book at hand, require only the first five minutes. (Theorem 3)
+2. Add friction to bad behavior: put the phone in another room. (Theorem 3)
+3. When disappointed, write down the original expectation and the actual result, then judge whether the expectation should change. (Theorem 4)
+4. Before setting a goal, ask: if nobody knew, would I still want to do this? (Theorem 6)
 
 **For others**
 
-To be heard, talk about the matter first, not judge the person. To get someone to act, make the first step easy and rewarding.
+To be heard, talk about the matter first, not judge the person (Theorem 1). To get someone to act, make the first step easy and rewarding (Theorem 3).
 
 **For relationships**
 
-In a dispute, state feelings and facts separately: "I feel ignored" is a feeling; "you didn't reply" needs checking.
+In a dispute, state feelings and facts separately: "I feel ignored" is a feeling; "you didn't reply" needs checking. (Theorem 2)
 
 ### Boundaries
 
@@ -222,6 +230,13 @@ Division of labor and exchange raise a new problem: I deliver consumption today,
 
 Money itself is not consumption; it is a ledger recording who has delivered consumption and who still has the right to claim consumption. Earning is recording an entry after delivering consumption; spending is canceling an entry when claiming consumption; savings are unredeemed claims; borrowing is claiming future consumption early. However large the numbers in the ledger, if resources and consumption have not changed, the economy has not changed.
 
+**Auxiliary premises** (not axioms; stated explicitly where a theorem depends on them):
+
+- Everything is energy; production only changes form (Axiom 1)
+- People's abilities differ (division of labor and exchange)
+- The records in the ledger are recognized and enforced by society (Theorem 4)
+- The borrower must ultimately repay with new claims (Theorem 5)
+
 ### 3 Theorems
 
 **Theorem 1: Production That Is Never Consumed in the End Is Waste**
@@ -276,18 +291,18 @@ By Axiom 3, borrowing is claiming consumption early. By Axiom 2, the world is ra
 
 **For organizations**
 
-1. Before investing, write down: who will consume, how soon it can be seen, and when to stop if it falls short.
-2. Before stimulating consumption, check whether resources are idle. When idle there is room; when fully used, it mainly pushes up prices or crowds out others.
+1. Before investing, write down: who will consume, how soon it can be seen, and when to stop if it falls short. (Theorem 1)
+2. Before stimulating consumption, check whether resources are idle. When idle there is room; when fully used, it mainly pushes up prices or crowds out others. (Theorem 2)
 
 **For firms**
 
-1. First verify in small batches that someone will pay, then expand production.
-2. Verify by repeat purchases, payment collection, and voluntary payment, not by output.
+1. First verify in small batches that someone will pay, then expand production. (Theorem 3)
+2. Verify by repeat purchases, payment collection, and voluntary payment, not by output. (Theorem 3)
 
 **For individuals**
 
-1. To raise income, first find out who is willing to pay for what you do.
-2. Before borrowing, ask: which future income repays this, and what if that income falls through?
+1. To raise income, first find out who is willing to pay for what you do. (Theorem 3)
+2. Before borrowing, ask: which future income repays this, and what if that income falls through? (Theorem 5)
 
 ### Boundaries
 

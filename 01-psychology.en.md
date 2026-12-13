@@ -44,6 +44,12 @@ Acting from the true self, a person is happy, subconscious and surface aligned. 
 
 Recognition criterion: what one still wants to do with nobody watching, no recognition, and no reward comes from the true self; what one does only for recognition and safety comes from the false self. Judge by this criterion first, then look at the feeling settlement; do not infer backward from happiness.
 
+**Auxiliary premises** (not axioms; stated explicitly where a theorem depends on them):
+
+- People usually do not notice that their information is incomplete (Theorem 2)
+- Imagining the future also produces present feelings (Theorem 3)
+- The good feelings brought by recognition fade and need new recognition to replenish them (Theorem 6)
+
 ## 3 Theorems
 
 ### Theorem 1: People Tend to First Resist Words That Negate Them
@@ -110,18 +116,18 @@ By Axiom 3, the false self exchanges through recognition, while the true self se
 
 **For oneself**
 
-1. Make good behavior easy to start: keep the book at hand, require only the first five minutes.
-2. Add friction to bad behavior: put the phone in another room.
-3. When disappointed, write down the original expectation and the actual result, then judge whether the expectation should change.
-4. Before setting a goal, ask: if nobody knew, would I still want to do this?
+1. Make good behavior easy to start: keep the book at hand, require only the first five minutes. (Theorem 3)
+2. Add friction to bad behavior: put the phone in another room. (Theorem 3)
+3. When disappointed, write down the original expectation and the actual result, then judge whether the expectation should change. (Theorem 4)
+4. Before setting a goal, ask: if nobody knew, would I still want to do this? (Theorem 6)
 
 **For others**
 
-To be heard, talk about the matter first, not judge the person. To get someone to act, make the first step easy and rewarding.
+To be heard, talk about the matter first, not judge the person (Theorem 1). To get someone to act, make the first step easy and rewarding (Theorem 3).
 
 **For relationships**
 
-In a dispute, state feelings and facts separately: "I feel ignored" is a feeling; "you didn't reply" needs checking.
+In a dispute, state feelings and facts separately: "I feel ignored" is a feeling; "you didn't reply" needs checking. (Theorem 2)
 
 ## Boundaries
 
