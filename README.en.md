@@ -53,7 +53,7 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. First induce axioms upward from phenomena, then deduce downward from the axioms.
 
-#### 2.1 Why: Why People Act
+**2.1 Why: Why People Act**
 
 Hungry, people look for food; cold, they look for clothes; praised, they feel happy; scolded, they feel bad. Parents love their children, lovers love each other, fans love idols — it looks as if they love other people. Ask one level further: loving a child meets one's own concern, loving a partner meets one's own needs, loving an idol meets one's own projection. Induce upward until there is nowhere further to go, and we get Axiom 1:
 
@@ -61,7 +61,7 @@ Hungry, people look for food; cold, they look for clothes; praised, they feel ha
 
 Loving others is a way of loving oneself. Love that meets none of one's own needs does not exist. This sentence cannot be proved, and precisely because it cannot be proved, it is an axiom.
 
-#### 2.2 What: On What Basis People Judge
+**2.2 What: On What Basis People Judge**
 
 The actions people take sometimes benefit their own survival and sometimes harm themselves. The motive has not changed — it is always self-love — yet the results are opposite. Why? Ask one level further: people's cognition is finite, their information is finite, and the world is also random. Induce upward until there is nowhere further to go, and we get Axiom 2:
 
@@ -69,7 +69,7 @@ The actions people take sometimes benefit their own survival and sometimes harm 
 
 Resources here mean cognition and information: people cannot see all the facts or compute all the consequences. The world is random: the same action may succeed this time and fail next time. Axiom 1 governs motive; Axiom 2 governs ability. The motive is always self-love; when ability falls short, good intentions produce bad outcomes.
 
-#### 2.3 How: How People Act
+**2.3 How: How People Act**
 
 People know perfectly well that staying up late harms their health, yet they stay up late; they know they should study, yet they scroll on their phones. They understand all the reasoning and still cannot do it. No new axiom is needed here: cognition is finite, feelings are low-cost immediate signals, and reasoning requires linguistic processing, which is costly and slow. This yields a corollary: feelings come before reasoning. People first have feelings, then find reasons; reasoning only provides explanations after the fact.
 
@@ -83,23 +83,23 @@ How to tell them apart: things you still want to do when no one is watching, wit
 
 ### 3 Theorems
 
-#### Theorem 1: People Cannot Take In Words That Negate Them
+**Theorem 1: People Cannot Take In Words That Negate Them**
 
 By Axiom 1, people love only themselves. Words that negate a person bring painful feelings, and by the corollary, feelings come before reasoning, so people first dodge the pain and only then discuss right and wrong. That is why the more direct the criticism, the more defensive the other person becomes. An argument is not about who is right; it is about who admits first that they are not good.
 
-#### Theorem 2: People Take Their Own Feelings as Facts
+**Theorem 2: People Take Their Own Feelings as Facts**
 
 By Axiom 2, cognition and information are finite, and people can only obtain a small part of the world. Whatever they obtain, they take as the whole, and take their own feelings as the world itself: I feel you look down on me, therefore you look down on me; I feel this has no hope, therefore this has no hope. Misunderstanding arises from this: two people are not arguing about the same thing, but about their respective feelings.
 
-#### Theorem 3: Changing Behavior Means Changing Feelings, Not Reasoning
+**Theorem 3: Changing Behavior Means Changing Feelings, Not Reasoning**
 
 By the corollary, action is driven by feelings. Reasoning changes explanations, not feelings, so even when the reasoning gets through, behavior does not change. To change behavior, first change feelings: attach good feelings to good behavior in the present moment, and bad feelings to bad behavior in the present moment.
 
-#### Theorem 4: Pain Comes from the Gap Between Feelings and Expectations
+**Theorem 4: Pain Comes from the Gap Between Feelings and Expectations**
 
 By Axiom 1, people love themselves and therefore have expectations of themselves; by Axiom 2, the world is random and results are not decided by expectations. When feelings fall below expectations, pain arises. The higher the expectations, the more painful the same feelings. So pain is not decided by the event itself, but by the gap. There are two ways to reduce pain: raise the feelings, or lower the expectations.
 
-#### Theorem 5: People Pay Only for Their Own Feelings
+**Theorem 5: People Pay Only for Their Own Feelings**
 
 By Axiom 1 and the corollary that feelings come before reasoning, when people spend money, time, and energy, what they buy is always their own feelings: comfort, safety, approval, being loved. Products sell feelings, reasoning sells peace of mind, companionship sells not being alone. Whoever can steadily provide a certain feeling will keep receiving sustained investment.
 
@@ -157,7 +157,7 @@ The theorems in this system are tendencies, not iron laws. Not taking in critici
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. First induce axioms upward from phenomena, then deduce downward from the axioms.
 
-#### 2.1 Why: Why Produce?
+**2.1 Why: Why Produce?**
 
 Grain is grown to be eaten, cloth is woven to be worn, houses are built to be lived in, cars are made to be driven. Lay out every act of production and they share exactly one thing: what is made is meant, in the end, to be used. Induce upward until there is nowhere further to go, and we get Axiom 1:
 
@@ -167,7 +167,7 @@ If not for consumption, what would production mean? This sentence cannot be prov
 
 Auxiliary premise (from physics): Everything is energy. Production does not create energy; it only changes energy's appearance and form. The essence stays the same; only the form changes. A change of form always points toward a use, and use is consumption.
 
-#### 2.2 What: What to Produce, and What Not to Produce
+**2.2 What: What to Produce, and What Not to Produce**
 
 Why do needs always exceed resources? Ask one level further: land is finite, raw materials are finite, and a producer's time is finite — twenty-four hours a day, a few decades in a life. The world is also random: the same production may be consumed this time and wanted by no one next time. Induce upward until there is nowhere further to go, and we get Axiom 2:
 
@@ -179,7 +179,7 @@ One step further: in division of labor and exchange, producers and consumers are
 
 Axiom 2 poses the choice; Axiom 1 gives the standard for answering it: produce what consumers need most, and do not produce what consumers do not want.
 
-#### 2.3 How: How to Produce and How to Exchange
+**2.3 How: How to Produce and How to Exchange**
 
 **Efficiency first.** This needs no new axiom: production is for consumption, and resources are finite, so the more consumption the same resources become, the better, and the less waste, the better.
 
@@ -193,23 +193,23 @@ Money itself is not consumption. It is a ledger recording who has delivered cons
 
 ### 3 Theorems
 
-#### Theorem 1: Production That Is Never Consumed in the End Is Waste
+**Theorem 1: Production That Is Never Consumed in the End Is Waste**
 
 The purpose of production is consumption. If the purpose is not achieved, the cost paid is waste. When something is made and in the end no one uses it, the cost of changing its form has already been paid, but the value is never realized. Inventory, unfinished projects, and excess capacity are all results of production detached from consumption. Note the words "in the end": not yet sold is not waste; never consumed by anyone is.
 
-#### Theorem 2: The Endpoint of Investment Is Also Consumption
+**Theorem 2: The Endpoint of Investment Is Also Consumption**
 
 Investment first produces the means of production, then uses them to produce products. By Theorem 1, if the products are never consumed in the end, the whole chain is waste. So however far investment goes around, its endpoint must land on consumption; if it cannot land there, it is waste.
 
 Consumption and investment differ only in time: ordinary consumption exchanges for present experience, investment exchanges for future consumption. However far the detour, in the end someone must consume for it to count as complete.
 
-#### Theorem 3: Shares of Consumption Rise and Fall Against Each Other
+**Theorem 3: Shares of Consumption Rise and Fall Against Each Other**
 
 By Axiom 2, the resources that can be consumed in any given period are finite. The total is finite, so if one side takes more, the other side gets less.
 
 Whatever share one side's consumption takes up, the other sides have that much less. The share taken by inefficient consumption does not come back, and the other sides' consumption is pressed down. Shares rise and fall against each other, without exception.
 
-#### Theorem 4: Income Comes from the Completion of Consumption
+**Theorem 4: Income Comes from the Completion of Consumption**
 
 The purpose of production is consumption, so only when a product is consumed is production complete. In exchange, the consumer's payment confirms that this consumption is complete. A firm's income is, in essence, a charge for completed consumption. If no one consumes, no one pays, and the firm cannot survive.
 
@@ -217,7 +217,7 @@ By Axiom 3, money is a ledger, that is, an IOU. When you deliver consumption, th
 
 From this it follows: commerce is the greatest charity. First set the standard of comparison: charity is meeting other people's needs, and "greatest" is measured by the total amount of needs met and by sustainability. Commerce is production, production is for consumption, and consumption meets other people's needs; only then do they pay, and only then is your claim entered in the ledger. So the precondition for receiving money is meeting other people's needs first — and that is charity. Now compare scale: ordinary charity gives away one's own resources; resources are finite, and when they are given away, they are gone — the ceiling is one person's stock. Commerce, after meeting a need, receives an IOU and can organize production again and meet needs again; the cycle does not run out. Division of labor and exchange can also mobilize many people's resources, so its scale is not limited by one person's stock. Therefore commerce is the greatest charity, and the merchant is a philanthropist.
 
-#### Theorem 5: Growth Is Measured by Completed Consumption, Not by Piled-Up Production
+**Theorem 5: Growth Is Measured by Completed Consumption, Not by Piled-Up Production**
 
 By Theorem 1, production without consumption is waste. So however much production piles up, the part that is not consumed does not count as growth. Real growth is more production being consumed: forms that fit needs better, less loss, a faster cycle. Production without consumption, however large the numbers on the books, is only waste growing larger.
 
