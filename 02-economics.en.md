@@ -8,15 +8,15 @@
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | Money is a ledger, that is, an IOU |
 
-## Definition
+## 1 Definition
 
 > **Economics is the process by which finite resources become consumption, and the allocation of who gets that consumption along the way.**
 
-## Inducing the Axioms
+## 2 Axioms
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. First induce axioms upward from phenomena, then deduce downward from the axioms.
 
-### Why: Why Produce?
+### 2.1 Why: Why Produce?
 
 Grain is grown to be eaten, cloth is woven to be worn, houses are built to be lived in, cars are made to be driven. Lay out every act of production and they share exactly one thing: what is made is meant, in the end, to be used. Induce upward until there is nowhere further to go, and we get Axiom 1:
 
@@ -26,7 +26,7 @@ If not for consumption, what would production mean? This sentence cannot be prov
 
 Auxiliary premise (from physics): Everything is energy. Production does not create energy; it only changes energy's appearance and form. The essence stays the same; only the form changes. A change of form always points toward a use, and use is consumption.
 
-### What: What to Produce, and What Not to Produce
+### 2.2 What: What to Produce, and What Not to Produce
 
 Why do needs always exceed resources? Ask one level further: land is finite, raw materials are finite, and a producer's time is finite — twenty-four hours a day, a few decades in a life. The world is also random: the same production may be consumed this time and wanted by no one next time. Induce upward until there is nowhere further to go, and we get Axiom 2:
 
@@ -38,7 +38,7 @@ One step further: in division of labor and exchange, producers and consumers are
 
 Axiom 2 poses the choice; Axiom 1 gives the standard for answering it: produce what consumers need most, and do not produce what consumers do not want.
 
-### How: How to Produce and How to Exchange
+### 2.3 How: How to Produce and How to Exchange
 
 **Efficiency first.** This needs no new axiom: production is for consumption, and resources are finite, so the more consumption the same resources become, the better, and the less waste, the better.
 
@@ -50,7 +50,7 @@ Division of labor and exchange raises a new problem: I deliver consumption today
 
 Money itself is not consumption. It is a ledger recording who has delivered consumption and who still has the right to claim consumption. Earning money is entering a credit after delivering consumption; spending money is cancelling an entry when claiming consumption; savings are claims not yet redeemed; borrowing is claiming future consumption in advance. However large the numbers in the ledger grow, if resources and consumption have not changed, the economy has not changed.
 
-## Deducing the Theorems
+## 3 Theorems
 
 ### Theorem 1: Production That Is Never Consumed in the End Is Waste
 
@@ -80,7 +80,7 @@ From this it follows: commerce is the greatest charity. First set the standard o
 
 By Theorem 1, production without consumption is waste. So however much production piles up, the part that is not consumed does not count as growth. Real growth is more production being consumed: forms that fit needs better, less loss, a faster cycle. Production without consumption, however large the numbers on the books, is only waste growing larger.
 
-## Problems
+## 4 Problems
 
 **Inflation.** By Axiom 3, money is a ledger. When the numbers in the ledger grow faster than completed consumption, each unit of IOU can claim less consumption, and prices rise. Printing money does not create consumption; it only dilutes IOUs. The essence of inflation is ledger numbers detaching from real consumption.
 
@@ -92,7 +92,7 @@ By Theorem 1, production without consumption is waste. So however much productio
 
 **The business cycle.** By Theorem 2, the endpoint of investment is consumption, but consumption lies in the future and judgment relies on prediction. When predictions are optimistic, production expands; if consumption does not keep up, inventory, losses, and contraction follow; when contraction goes too far and consumption recovers, expansion begins again. The cycle is the necessary result of production and consumption being out of sync in time: production happens now, verification happens in the future, and uncertainty lies in between.
 
-## Solutions
+## 5 Solutions
 
 1. If the numbers in the ledger keep growing faster than completed consumption, prices must rise; if the two grow in sync, prices must stay stable.
 2. If production expands detached from consumption, inventory, price cuts, and losses must follow in sequence, until capacity exits; if the expansion is verified by consumption, they will not.

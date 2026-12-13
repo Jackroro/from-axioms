@@ -21,17 +21,17 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 <summary><strong>Contents</strong></summary>
 
 - [01 Psychology](#01-psychology)
-  - [Definition](#definition)
-  - [Axioms](#inducing-the-axioms)
-  - [Theorems](#deducing-the-theorems)
-  - [Problems](#problems)
-  - [Solutions](#solutions)
+  - [1 Definition](#1-definition)
+  - [2 Axioms](#2-axioms)
+  - [3 Theorems](#3-theorems)
+  - [4 Problems](#4-problems)
+  - [5 Solutions](#5-solutions)
 - [02 Economics](#02-economics)
-  - [Definition](#definition-1)
-  - [Axioms](#inducing-the-axioms-1)
-  - [Theorems](#deducing-the-theorems-1)
-  - [Problems](#problems-1)
-  - [Solutions](#solutions-1)
+  - [1 Definition](#1-definition-1)
+  - [2 Axioms](#2-axioms-1)
+  - [3 Theorems](#3-theorems-1)
+  - [4 Problems](#4-problems-1)
+  - [5 Solutions](#5-solutions-1)
 
 </details>
 
@@ -45,15 +45,15 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | The true self and the false self settle in feelings |
 
-### Definition
+### 1 Definition
 
 > **Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
 
-### Inducing the Axioms
+### 2 Axioms
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. First induce axioms upward from phenomena, then deduce downward from the axioms.
 
-#### Why: Why People Act
+#### 2.1 Why: Why People Act
 
 Hungry, people look for food; cold, they look for clothes; praised, they feel happy; scolded, they feel bad. Parents love their children, lovers love each other, fans love idols — it looks as if they love other people. Ask one level further: loving a child meets one's own concern, loving a partner meets one's own needs, loving an idol meets one's own projection. Induce upward until there is nowhere further to go, and we get Axiom 1:
 
@@ -61,7 +61,7 @@ Hungry, people look for food; cold, they look for clothes; praised, they feel ha
 
 Loving others is a way of loving oneself. Love that meets none of one's own needs does not exist. This sentence cannot be proved, and precisely because it cannot be proved, it is an axiom.
 
-#### What: On What Basis People Judge
+#### 2.2 What: On What Basis People Judge
 
 The actions people take sometimes benefit their own survival and sometimes harm themselves. The motive has not changed — it is always self-love — yet the results are opposite. Why? Ask one level further: people's cognition is finite, their information is finite, and the world is also random. Induce upward until there is nowhere further to go, and we get Axiom 2:
 
@@ -69,7 +69,7 @@ The actions people take sometimes benefit their own survival and sometimes harm 
 
 Resources here mean cognition and information: people cannot see all the facts or compute all the consequences. The world is random: the same action may succeed this time and fail next time. Axiom 1 governs motive; Axiom 2 governs ability. The motive is always self-love; when ability falls short, good intentions produce bad outcomes.
 
-#### How: How People Act
+#### 2.3 How: How People Act
 
 People know perfectly well that staying up late harms their health, yet they stay up late; they know they should study, yet they scroll on their phones. They understand all the reasoning and still cannot do it. No new axiom is needed here: cognition is finite, feelings are low-cost immediate signals, and reasoning requires linguistic processing, which is costly and slow. This yields a corollary: feelings come before reasoning. People first have feelings, then find reasons; reasoning only provides explanations after the fact.
 
@@ -81,7 +81,7 @@ Acting as the true self makes a person happy; the subconscious and the surface a
 
 How to tell them apart: things you still want to do when no one is watching, with no approval and no reward, come from the true self; things you do only for approval and safety come from the false self. Judge by this standard first, then look at how feelings settle; do not infer backward from whether the result is happiness.
 
-### Deducing the Theorems
+### 3 Theorems
 
 #### Theorem 1: People Cannot Take In Words That Negate Them
 
@@ -103,7 +103,7 @@ By Axiom 1, people love themselves and therefore have expectations of themselves
 
 By Axiom 1 and the corollary that feelings come before reasoning, when people spend money, time, and energy, what they buy is always their own feelings: comfort, safety, approval, being loved. Products sell feelings, reasoning sells peace of mind, companionship sells not being alone. Whoever can steadily provide a certain feeling will keep receiving sustained investment.
 
-### Problems
+### 4 Problems
 
 **Why self-discipline always fails.** By Theorem 3, staying up late and scrolling feel good in the present moment, while studying and sleeping early feel bad in the present moment. Reasoning stands in the future, feelings stand in the present, and action obeys the present. Self-discipline that relies on willpower against feelings is bound to repeat its failure.
 
@@ -115,7 +115,7 @@ By Axiom 1 and the corollary that feelings come before reasoning, when people sp
 
 **Why envy happens only toward people nearby.** By Theorem 4, pain comes from the gap. A stranger's success does not enter one's own coordinate system of expectations, while the success of someone nearby directly widens the gap. The closer the person, the stronger the feeling of the gap.
 
-### Solutions
+### 5 Solutions
 
 1. If reasoning alone is used without changing feelings, behavior must relapse to the position feelings decide; if feelings change, behavior must change with them.
 2. If the supply of a certain feeling is cut off, investment must shift to wherever a similar feeling can be provided; if the supply is stable, the investment must continue.
@@ -149,15 +149,15 @@ The theorems in this system are tendencies, not iron laws. Not taking in critici
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | Money is a ledger, that is, an IOU |
 
-### Definition
+### 1 Definition
 
 > **Economics is the process by which finite resources become consumption, and the allocation of who gets that consumption along the way.**
 
-### Inducing the Axioms
+### 2 Axioms
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. First induce axioms upward from phenomena, then deduce downward from the axioms.
 
-#### Why: Why Produce?
+#### 2.1 Why: Why Produce?
 
 Grain is grown to be eaten, cloth is woven to be worn, houses are built to be lived in, cars are made to be driven. Lay out every act of production and they share exactly one thing: what is made is meant, in the end, to be used. Induce upward until there is nowhere further to go, and we get Axiom 1:
 
@@ -167,7 +167,7 @@ If not for consumption, what would production mean? This sentence cannot be prov
 
 Auxiliary premise (from physics): Everything is energy. Production does not create energy; it only changes energy's appearance and form. The essence stays the same; only the form changes. A change of form always points toward a use, and use is consumption.
 
-#### What: What to Produce, and What Not to Produce
+#### 2.2 What: What to Produce, and What Not to Produce
 
 Why do needs always exceed resources? Ask one level further: land is finite, raw materials are finite, and a producer's time is finite — twenty-four hours a day, a few decades in a life. The world is also random: the same production may be consumed this time and wanted by no one next time. Induce upward until there is nowhere further to go, and we get Axiom 2:
 
@@ -179,7 +179,7 @@ One step further: in division of labor and exchange, producers and consumers are
 
 Axiom 2 poses the choice; Axiom 1 gives the standard for answering it: produce what consumers need most, and do not produce what consumers do not want.
 
-#### How: How to Produce and How to Exchange
+#### 2.3 How: How to Produce and How to Exchange
 
 **Efficiency first.** This needs no new axiom: production is for consumption, and resources are finite, so the more consumption the same resources become, the better, and the less waste, the better.
 
@@ -191,7 +191,7 @@ Division of labor and exchange raises a new problem: I deliver consumption today
 
 Money itself is not consumption. It is a ledger recording who has delivered consumption and who still has the right to claim consumption. Earning money is entering a credit after delivering consumption; spending money is cancelling an entry when claiming consumption; savings are claims not yet redeemed; borrowing is claiming future consumption in advance. However large the numbers in the ledger grow, if resources and consumption have not changed, the economy has not changed.
 
-### Deducing the Theorems
+### 3 Theorems
 
 #### Theorem 1: Production That Is Never Consumed in the End Is Waste
 
@@ -221,7 +221,7 @@ From this it follows: commerce is the greatest charity. First set the standard o
 
 By Theorem 1, production without consumption is waste. So however much production piles up, the part that is not consumed does not count as growth. Real growth is more production being consumed: forms that fit needs better, less loss, a faster cycle. Production without consumption, however large the numbers on the books, is only waste growing larger.
 
-### Problems
+### 4 Problems
 
 **Inflation.** By Axiom 3, money is a ledger. When the numbers in the ledger grow faster than completed consumption, each unit of IOU can claim less consumption, and prices rise. Printing money does not create consumption; it only dilutes IOUs. The essence of inflation is ledger numbers detaching from real consumption.
 
@@ -234,7 +234,7 @@ By Theorem 1, production without consumption is waste. So however much productio
 **The business cycle.** By Theorem 2, the endpoint of investment is consumption, but consumption lies in the future and judgment relies on prediction. When predictions are optimistic, production expands; if consumption does not keep up, inventory, losses, and contraction follow; when contraction goes too far and consumption recovers, expansion begins again. The cycle is the necessary result of production and consumption being out of sync in time: production happens now, verification happens in the future, and uncertainty lies in between.
 
 
-### Solutions
+### 5 Solutions
 
 1. If the numbers in the ledger keep growing faster than completed consumption, prices must rise; if the two grow in sync, prices must stay stable.
 2. If production expands detached from consumption, inventory, price cuts, and losses must follow in sequence, until capacity exits; if the expansion is verified by consumption, they will not.
