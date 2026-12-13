@@ -4,7 +4,7 @@
 
 ## Definition
 
-**Economics is the process by which finite resources become consumption, and the allocation of who gets that consumption along the way.**
+> **Economics is the process by which finite resources become consumption, and the allocation of who gets that consumption along the way.**
 
 ## Inducing the Axioms
 
@@ -14,7 +14,7 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 
 Grain is grown to be eaten, cloth is woven to be worn, houses are built to be lived in, cars are made to be driven. Lay out every act of production and they share exactly one thing: what is made is meant, in the end, to be used. Induce upward until there is nowhere further to go, and we get Axiom 1:
 
-**Axiom 1: The purpose of production is consumption.**
+> **Axiom 1: The purpose of production is consumption.**
 
 If not for consumption, what would production mean? This sentence cannot be proved, and precisely because it cannot be proved, it is an axiom.
 
@@ -24,7 +24,7 @@ Auxiliary premise (from physics): Everything is energy. Production does not crea
 
 Why do needs always exceed resources? Ask one level further: land is finite, raw materials are finite, and a producer's time is finite — twenty-four hours a day, a few decades in a life. The world is also random: the same production may be consumed this time and wanted by no one next time. Induce upward until there is nowhere further to go, and we get Axiom 2:
 
-**Axiom 2: Resources are finite, and the world is random.**
+> **Axiom 2: Resources are finite, and the world is random.**
 
 The most finite resource of all is human time. Because resources are finite, not everything can be produced at the same time; we must choose, and choose in order. By what standard? No new axiom is needed here — Axiom 1 already gives the answer: production is for consumption, so what to produce is decided by consumption. Produce what will be consumed; do not produce what will not be consumed.
 
@@ -40,7 +40,7 @@ Axiom 2 poses the choice; Axiom 1 gives the standard for answering it: produce w
 
 Division of labor and exchange raises a new problem: I deliver consumption today, and someone else delivers later — why should I trust that? Exchange needs bookkeeping. Induce upward, and we get Axiom 3:
 
-**Axiom 3: Money is a ledger, that is, an IOU.**
+> **Axiom 3: Money is a ledger, that is, an IOU.**
 
 Money itself is not consumption. It is a ledger recording who has delivered consumption and who still has the right to claim consumption. Earning money is entering a credit after delivering consumption; spending money is cancelling an entry when claiming consumption; savings are claims not yet redeemed; borrowing is claiming future consumption in advance. However large the numbers in the ledger grow, if resources and consumption have not changed, the economy has not changed.
 
@@ -106,4 +106,4 @@ This system explains direction, not quantities or timing. Exactly how much price
 
 ## In One Sentence
 
-The economy does not lack production; it lacks someone to consume after production. If the cycle connects, the economy lives; if it does not, the more production, the greater the waste.
+> **The economy does not lack production; it lacks someone to consume after production. If the cycle connects, the economy lives; if it does not, the more production, the greater the waste.**

@@ -4,7 +4,7 @@
 
 ## Definition
 
-**Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
+> **Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
 
 ## Inducing the Axioms
 
@@ -14,7 +14,7 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 
 Hungry, people look for food; cold, they look for clothes; praised, they feel happy; scolded, they feel bad. Parents love their children, lovers love each other, fans love idols — it looks as if they love other people. Ask one level further: loving a child meets one's own concern, loving a partner meets one's own needs, loving an idol meets one's own projection. Induce upward until there is nowhere further to go, and we get Axiom 1:
 
-**Axiom 1: People love only themselves.**
+> **Axiom 1: People love only themselves.**
 
 Loving others is a way of loving oneself. Love that meets none of one's own needs does not exist. This sentence cannot be proved, and precisely because it cannot be proved, it is an axiom.
 
@@ -22,7 +22,7 @@ Loving others is a way of loving oneself. Love that meets none of one's own need
 
 The actions people take sometimes benefit their own survival and sometimes harm themselves. The motive has not changed — it is always self-love — yet the results are opposite. Why? Ask one level further: people's cognition is finite, their information is finite, and the world is also random. Induce upward until there is nowhere further to go, and we get Axiom 2:
 
-**Axiom 2: Resources are finite, and the world is random.**
+> **Axiom 2: Resources are finite, and the world is random.**
 
 Resources here mean cognition and information: people cannot see all the facts or compute all the consequences. The world is random: the same action may succeed this time and fail next time. Axiom 1 governs motive; Axiom 2 governs ability. The motive is always self-love; when ability falls short, good intentions produce bad outcomes.
 
@@ -32,7 +32,7 @@ People know perfectly well that staying up late harms their health, yet they sta
 
 A person's relationship with themselves is the relationship between the true self and the false self. Everyone is born with a true self, living in the subconscious; society instills a false self from childhood, living on the surface. The false self is responsible for survival and exchanges for social approval; the true self is responsible for happiness and settles in feelings. Induce upward, and we get Axiom 3:
 
-**Axiom 3: The true self and the false self settle in feelings.**
+> **Axiom 3: The true self and the false self settle in feelings.**
 
 Acting as the true self makes a person happy; the subconscious and the surface agree. Acting as the false self may look happy on the surface, having gained approval and safety, but the subconscious will not be happy; the account is recorded in feelings. Feelings are the ledger: the approval the false self earns cannot fool the true self's settlement. The longer the two conflict, the greater the inner friction; when the conflict reaches the point where the ledger can no longer bear it, a person breaks down, rebels, or wakes up and returns to the true self.
 
@@ -92,4 +92,4 @@ The theorems in this system are tendencies, not iron laws. Not taking in critici
 
 ## In One Sentence
 
-People love only themselves, and what they love is the true self. Become yourself, be yourself — this is not a slogan but human nature: the false self is responsible for survival, the true self is responsible for happiness, and feelings settle the account in the end.
+> **People love only themselves, and what they love is the true self. Become yourself, be yourself — this is not a slogan but human nature: the false self is responsible for survival, the true self is responsible for happiness, and feelings settle the account in the end.**

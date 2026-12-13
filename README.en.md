@@ -4,16 +4,18 @@
 
 Dissecting the laws of each major discipline from first principles: induce axioms from phenomena, deduce theorems from axioms, and use theorems to explain phenomena and predict the future.
 
-All laws exist to predict the future and solve problems. Every discipline follows the same structure: definition, axioms, theorems, phenomena, predictions. The first four steps are means; prediction and solution are the purpose. A law that cannot explain phenomena, predict the future, or solve problems is useless.
+> **All laws exist to predict the future and solve problems.**
+
+Every discipline follows the same structure: definition, axioms, theorems, phenomena, predictions. The first four steps are means; prediction and solution are the purpose. A law that cannot explain phenomena, predict the future, or solve problems is useless.
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. Anything that can be derived from existing axioms must not pose as a new axiom; anything that can still be questioned one level further has not yet been induced down to the level of an axiom.
 
 ## Method
 
-1. Induction: Start from phenomena and keep asking why until there is nowhere further to ask. That gives the axioms.
-2. Deduction: Start from the axioms and derive theorems step by step.
-3. Audit: Check every theorem to see whether it uses the axioms or smuggles in a new premise. New premises must be stated explicitly, or the claim is downgraded to a reflection.
-4. Application: Use theorems to explain phenomena, predict the future, and propose solutions.
+1. **Induction**: Start from phenomena and keep asking why until there is nowhere further to ask. That gives the axioms.
+2. **Deduction**: Start from the axioms and derive theorems step by step.
+3. **Audit**: Check every theorem to see whether it uses the axioms or smuggles in a new premise. New premises must be stated explicitly, or the claim is downgraded to a reflection.
+4. **Application**: Use theorems to explain phenomena, predict the future, and propose solutions.
 
 <details>
 <summary><strong>Contents</strong></summary>
@@ -33,11 +35,13 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 
 </details>
 
+---
+
 ## 01 Economics
 
 ### Definition
 
-**Economics is the process by which finite resources become consumption, and the allocation of who gets that consumption along the way.**
+> **Economics is the process by which finite resources become consumption, and the allocation of who gets that consumption along the way.**
 
 ### Inducing the Axioms
 
@@ -47,7 +51,7 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 
 Grain is grown to be eaten, cloth is woven to be worn, houses are built to be lived in, cars are made to be driven. Lay out every act of production and they share exactly one thing: what is made is meant, in the end, to be used. Induce upward until there is nowhere further to go, and we get Axiom 1:
 
-**Axiom 1: The purpose of production is consumption.**
+> **Axiom 1: The purpose of production is consumption.**
 
 If not for consumption, what would production mean? This sentence cannot be proved, and precisely because it cannot be proved, it is an axiom.
 
@@ -57,7 +61,7 @@ Auxiliary premise (from physics): Everything is energy. Production does not crea
 
 Why do needs always exceed resources? Ask one level further: land is finite, raw materials are finite, and a producer's time is finite — twenty-four hours a day, a few decades in a life. The world is also random: the same production may be consumed this time and wanted by no one next time. Induce upward until there is nowhere further to go, and we get Axiom 2:
 
-**Axiom 2: Resources are finite, and the world is random.**
+> **Axiom 2: Resources are finite, and the world is random.**
 
 The most finite resource of all is human time. Because resources are finite, not everything can be produced at the same time; we must choose, and choose in order. By what standard? No new axiom is needed here — Axiom 1 already gives the answer: production is for consumption, so what to produce is decided by consumption. Produce what will be consumed; do not produce what will not be consumed.
 
@@ -73,7 +77,7 @@ Axiom 2 poses the choice; Axiom 1 gives the standard for answering it: produce w
 
 Division of labor and exchange raises a new problem: I deliver consumption today, and someone else delivers later — why should I trust that? Exchange needs bookkeeping. Induce upward, and we get Axiom 3:
 
-**Axiom 3: Money is a ledger, that is, an IOU.**
+> **Axiom 3: Money is a ledger, that is, an IOU.**
 
 Money itself is not consumption. It is a ledger recording who has delivered consumption and who still has the right to claim consumption. Earning money is entering a credit after delivering consumption; spending money is cancelling an entry when claiming consumption; savings are claims not yet redeemed; borrowing is claiming future consumption in advance. However large the numbers in the ledger grow, if resources and consumption have not changed, the economy has not changed.
 
@@ -139,13 +143,15 @@ This system explains direction, not quantities or timing. Exactly how much price
 
 ### In One Sentence
 
-The economy does not lack production; it lacks someone to consume after production. If the cycle connects, the economy lives; if it does not, the more production, the greater the waste.
+> **The economy does not lack production; it lacks someone to consume after production. If the cycle connects, the economy lives; if it does not, the more production, the greater the waste.**
+
+---
 
 ## 02 Psychology
 
 ### Definition
 
-**Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
+> **Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
 
 ### Inducing the Axioms
 
@@ -155,7 +161,7 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 
 Hungry, people look for food; cold, they look for clothes; praised, they feel happy; scolded, they feel bad. Parents love their children, lovers love each other, fans love idols — it looks as if they love other people. Ask one level further: loving a child meets one's own concern, loving a partner meets one's own needs, loving an idol meets one's own projection. Induce upward until there is nowhere further to go, and we get Axiom 1:
 
-**Axiom 1: People love only themselves.**
+> **Axiom 1: People love only themselves.**
 
 Loving others is a way of loving oneself. Love that meets none of one's own needs does not exist. This sentence cannot be proved, and precisely because it cannot be proved, it is an axiom.
 
@@ -163,7 +169,7 @@ Loving others is a way of loving oneself. Love that meets none of one's own need
 
 The actions people take sometimes benefit their own survival and sometimes harm themselves. The motive has not changed — it is always self-love — yet the results are opposite. Why? Ask one level further: people's cognition is finite, their information is finite, and the world is also random. Induce upward until there is nowhere further to go, and we get Axiom 2:
 
-**Axiom 2: Resources are finite, and the world is random.**
+> **Axiom 2: Resources are finite, and the world is random.**
 
 Resources here mean cognition and information: people cannot see all the facts or compute all the consequences. The world is random: the same action may succeed this time and fail next time. Axiom 1 governs motive; Axiom 2 governs ability. The motive is always self-love; when ability falls short, good intentions produce bad outcomes.
 
@@ -173,7 +179,7 @@ People know perfectly well that staying up late harms their health, yet they sta
 
 A person's relationship with themselves is the relationship between the true self and the false self. Everyone is born with a true self, living in the subconscious; society instills a false self from childhood, living on the surface. The false self is responsible for survival and exchanges for social approval; the true self is responsible for happiness and settles in feelings. Induce upward, and we get Axiom 3:
 
-**Axiom 3: The true self and the false self settle in feelings.**
+> **Axiom 3: The true self and the false self settle in feelings.**
 
 Acting as the true self makes a person happy; the subconscious and the surface agree. Acting as the false self may look happy on the surface, having gained approval and safety, but the subconscious will not be happy; the account is recorded in feelings. Feelings are the ledger: the approval the false self earns cannot fool the true self's settlement. The longer the two conflict, the greater the inner friction; when the conflict reaches the point where the ledger can no longer bear it, a person breaks down, rebels, or wakes up and returns to the true self.
 
@@ -233,4 +239,4 @@ The theorems in this system are tendencies, not iron laws. Not taking in critici
 
 ### In One Sentence
 
-People love only themselves, and what they love is the true self. Become yourself, be yourself — this is not a slogan but human nature: the false self is responsible for survival, the true self is responsible for happiness, and feelings settle the account in the end.
+> **People love only themselves, and what they love is the true self. Become yourself, be yourself — this is not a slogan but human nature: the false self is responsible for survival, the true self is responsible for happiness, and feelings settle the account in the end.**
