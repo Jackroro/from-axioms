@@ -4,7 +4,7 @@
 
 Dissecting the laws of each major discipline from first principles: induce axioms from phenomena, deduce theorems from axioms, and use theorems to explain phenomena and predict the future.
 
-Every discipline follows the same structure: first induce axioms upward from phenomena, then deduce theorems downward from the axioms, and finally use the theorems to explain phenomena, predict the future, and propose solutions.
+All laws exist to predict the future and solve problems. Every discipline follows the same structure: definition, axioms, theorems, phenomena, predictions. The first four steps are means; prediction and solution are the purpose. A law that cannot explain phenomena, predict the future, or solve problems is useless.
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. Anything that can be derived from existing axioms must not pose as a new axiom; anything that can still be questioned one level further has not yet been induced down to the level of an axiom.
 
@@ -23,13 +23,13 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
   - [Axioms](#inducing-the-axioms)
   - [Theorems](#deducing-the-theorems)
   - [Phenomena](#explaining-phenomena)
-  - [Predictions](#predictions)
+  - [Predictions & Solutions](#predictions)
 - [02 Psychology](#02-psychology)
   - [Definition](#definition-1)
   - [Axioms](#inducing-the-axioms-1)
   - [Theorems](#deducing-the-theorems-1)
   - [Phenomena](#explaining-phenomena-1)
-  - [Predictions](#predictions-1)
+  - [Predictions & Solutions](#predictions-1)
 
 </details>
 
