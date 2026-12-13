@@ -2,13 +2,13 @@
 
 # 02 Economic Problems
 
+**The economy does not lack production; it lacks someone to consume after production. When the cycle connects, the economy lives; when it does not, more production means more waste.**
+
 | Axiom | Statement |
 | :---: | :--- |
 | Axiom 1 | The purpose of production is consumption |
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | Money is a ledger, that is, an IOU |
-
-**The economy does not lack production; it lacks someone to consume after production. When the cycle connects, the economy lives; when it does not, more production means more waste.**
 
 ## 1 Definition
 

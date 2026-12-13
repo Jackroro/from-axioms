@@ -2,13 +2,13 @@
 
 # 01 Psychological Problems
 
+**People love only themselves, and what they love is the true self. Becoming yourself is not a slogan but human nature: the false self is responsible for survival, the true self for happiness, and feelings settle the account in the end.**
+
 | Axiom | Statement |
 | :---: | :--- |
 | Axiom 1 | People love only themselves |
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | The true self and the false self settle in feelings |
-
-**People love only themselves, and what they love is the true self. Becoming yourself is not a slogan but human nature: the false self is responsible for survival, the true self for happiness, and feelings settle the account in the end.**
 
 ## 1 Definition
 

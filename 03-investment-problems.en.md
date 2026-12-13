@@ -2,13 +2,13 @@
 
 # 03 Investment Problems
 
+**Everyone invests to make money, buying is for getting more money later, and price is decided by the number and quality of the consensus group. Before buying, first find who will pay; if you cannot find them, you are the one who pays.**
+
 | Axiom | Statement |
 | :---: | :--- |
 | Axiom 1 | Everyone invests to make money |
 | Axiom 2 | Buying is for getting more money later |
 | Axiom 3 | Consensus decides price, and consensus is decided by the number and quality of people |
-
-**Everyone invests to make money, buying is for getting more money later, and price is decided by the number and quality of the consensus group. Before buying, first find who will pay; if you cannot find them, you are the one who pays.**
 
 ## 1 Definition
 
