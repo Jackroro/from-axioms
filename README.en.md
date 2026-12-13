@@ -2,11 +2,11 @@
 
 # From Axioms
 
-Dissecting the laws of each major discipline from first principles: induce axioms from phenomena, deduce theorems from axioms, and use theorems to explain phenomena and predict the future.
+Solving problems with first-principles thinking: think through the causes of a problem, induce axioms from phenomena, deduce theorems from axioms, find the laws, predict the future, and solve the problem. Currently: 01 Psychological Problems, 02 Economic Problems.
 
 > **All laws exist to predict the future and solve problems.**
 
-Every discipline follows the same structure: definition, axioms, theorems, problems, solutions. The first four steps are means; solutions are the purpose. A law that cannot explain phenomena, predict the future, or solve problems is useless.
+Every class of problems follows the same structure: definition, axioms, theorems, problems, solutions. The first four steps are means; solutions are the purpose. A law that cannot explain phenomena, predict the future, or solve problems is useless.
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. Anything that can be derived from existing axioms must not pose as a new axiom; anything that can still be questioned one level further has not yet been induced down to the level of an axiom.
 
@@ -20,13 +20,13 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 <details>
 <summary><strong>Contents</strong></summary>
 
-- [01 Psychology](#01-psychology)
+- [01 Psychological Problems](#01-psychological-problems)
   - [1 Definition](#1-definition)
   - [2 Axioms](#2-axioms)
   - [3 Theorems](#3-theorems)
   - [4 Problems](#4-problems)
   - [5 Solutions](#5-solutions)
-- [02 Economics](#02-economics)
+- [02 Economic Problems](#02-economic-problems)
   - [1 Definition](#1-definition-1)
   - [2 Axioms](#2-axioms-1)
   - [3 Theorems](#3-theorems-1)
@@ -37,7 +37,7 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 
 ---
 
-## 01 Psychology
+## 01 Psychological Problems
 
 | Axiom | Statement |
 | :---: | :--- |
@@ -248,7 +248,7 @@ The theorems of this system are tendencies, not iron laws; training and environm
 
 ---
 
-## 02 Economics
+## 02 Economic Problems
 
 | Axiom | Statement |
 | :---: | :--- |
