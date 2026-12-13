@@ -13,10 +13,11 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 
 ## Method
 
-1. **Induction**: Start from phenomena and keep asking why until there is nowhere further to ask. That gives the axioms.
-2. **Deduction**: Start from the axioms and derive theorems step by step.
-3. **Audit**: Check every theorem to see whether it uses the axioms or smuggles in a new premise. New premises must be stated explicitly, or the claim is downgraded to a reflection.
-4. **Application**: Use theorems to explain phenomena, predict the future, and propose solutions.
+1. **Definition**: Define the problem first; state clearly what is to be solved.
+2. **Induction**: Start from phenomena and keep asking why until there is nowhere further to ask. That gives the axioms.
+3. **Deduction**: Start from the axioms and derive theorems step by step.
+4. **Audit**: Check every theorem to see whether it uses the axioms or smuggles in a new premise. New premises must be stated explicitly, or the claim is downgraded to a reflection.
+5. **Application**: Use theorems to explain phenomena, predict the future, and propose solutions.
 
 <details>
 <summary><strong>Contents</strong></summary>
