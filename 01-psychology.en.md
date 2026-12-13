@@ -58,6 +58,8 @@ Recognition criterion: what one still wants to do with nobody watching, no recog
 
 By Axiom 1, people love only themselves, and words that negate them bring painful feelings. By the corollary, feelings come before reasoning, so people first avoid the pain, then discuss right and wrong. The more criticism points at the person themselves, the more defensive they become.
 
+Transition: words negating oneself negate one's value or interests and are experienced as painful feelings; resisting is the immediate reaction of avoiding pain, with higher present priority than discussing right and wrong.
+
 **Falsification condition:** When explicitly negated, people generally check the facts first rather than defend themselves first.
 
 ### Theorem 2: People Easily Take Their Own Feelings as Facts
@@ -65,6 +67,8 @@ By Axiom 1, people love only themselves, and words that negate them bring painfu
 Premise: people usually do not notice that their information is incomplete.
 
 By Axiom 2, cognition and information are finite, so people receive only part of the world. By the premise above, the missing part does not announce its absence, so people take what they received as the whole: "I feel you look down on me" becomes "you look down on me."
+
+Transition: people take present feelings as a direct reflection of the external state; the missing part neither signals its absence nor automatically triggers checking.
 
 **Falsification condition:** Without reminders or training, people habitually check the facts before drawing conclusions.
 
@@ -74,6 +78,8 @@ Premise: imagining the future also produces present feelings.
 
 By the corollary, action is driven by feelings, depending on which feeling is stronger in the present. Reasoning alone, with feelings unchanged, usually leaves behavior unchanged. If reasoning makes a person vividly imagine the consequences and thereby changes the present feeling, behavior changes too. This is why some people can endure discomfort to prepare for an exam: the imagined result gives them a stronger feeling.
 
+Transition: reasoning that triggers no sufficiently strong present feeling cannot drive action; action changes when imagined feelings outweigh present discomfort.
+
 **Falsification condition:** The balance of present feelings does not change at all, yet behavior changes stably.
 
 ### Theorem 4: The Pain of Expectation Comes from the Gap Between Result and Expectation
@@ -81,6 +87,8 @@ By the corollary, action is driven by feelings, depending on which feeling is st
 By Axiom 1, people love themselves and therefore hold expectations for themselves; by Axiom 2, the world is random and results do not obey expectations. When the result falls below the expectation, pain arises. For the same result, higher expectations mean more pain.
 
 This theorem explains only the pain of disappointment. Direct pain such as illness is not covered.
+
+Transition: loving oneself, people set desired outcomes; results below expectation are settled as disappointment, and the larger the gap, the stronger the pain.
 
 **Falsification condition:** With the same result, people with high expectations feel no worse than people with low expectations.
 
@@ -90,6 +98,8 @@ By Axiom 1 and the corollary, people spend money, time, and energy in exchange f
 
 Feelings here mean concrete feelings one can name. Investments where one cannot say what feeling was obtained are not explained by this theorem.
 
+Transition: sustained investment requires the feeling to be repeatedly obtainable or maintainable, or the alternatives to be worse.
+
 **Falsification condition:** An investment brings no good feelings and relieves no bad feelings over the long term, yet the person does not exit when they can.
 
 ### Theorem 6: Goals Achieved Only for Recognition Bring Satisfaction That Rarely Lasts
@@ -98,11 +108,15 @@ Premise: the good feelings brought by recognition fade and need new recognition 
 
 By Axiom 3, the false self exchanges through recognition, while the true self settles in feelings. What is done only for recognition brings recognition when achieved, but the true self settles no happiness; when recognition fades, only emptiness remains. Hence the need for the next goal, and the longer this goes on, the greater the internal friction.
 
+Transition: recognition belongs to the false self's exchange and does not equal the true self's feeling settlement; long dominance by the false self keeps squeezing the true self, and internal friction grows.
+
 **Falsification condition:** Goals judged as false-self goals by the recognition criterion in Section 2 bring long-term stable happiness once achieved.
 
 ### Theorem 7: People Tend to Accept Explanations That Make Them Feel Better
 
 By Axiom 1 and the corollary, people feel first, then find reasons. When several explanations all make sense, people easily choose the one that makes them feel better.
+
+Transition: feeling better is a positive feeling; when several explanations all make sense, choosing the one that brings it accords with Axiom 1.
 
 **Falsification condition:** With equal strength of evidence, people accept explanations favorable and unfavorable to themselves at the same rate.
 
@@ -112,11 +126,15 @@ Premise: what one has invested in is counted as part of "oneself."
 
 By Axiom 1 and the premise above, giving it up means admitting that what one paid came to nothing, which feels painful, so people tend to keep investing to postpone that pain.
 
+Transition: as long as one has not given up, the possibility of recovery postpones the pain of "the loss is final"; stopping investment means admitting the loss now.
+
 **Falsification condition:** With the same prospects, people who invested more give up as easily as people who invested less.
 
 ### Theorem 9: People Conform More Easily in Public Than Anonymously
 
 By Axiom 3, the false self exchanges through recognition. Voicing a different opinion in public may lose recognition, so people tend to follow the majority.
+
+Transition: following the majority usually better preserves recognition and avoids exclusion; anonymity weakens the visibility and consequences of recognition exchange.
 
 **Falsification condition:** The rate of conformity does not differ between anonymous and public settings.
 
@@ -125,6 +143,8 @@ By Axiom 3, the false self exchanges through recognition. Voicing a different op
 Premise: people use recent common outcomes as their next expectation.
 
 By Theorem 4, when outcomes keep improving, expectations rise with them, the gap reappears, and the added happiness decreases.
+
+Transition: once the new outcome becomes the new normal, what exceeded expectations no longer exceeds them, and the added happiness decreases.
 
 **Falsification condition:** After conditions improve, happiness stays high over the long term and does not fall back.
 

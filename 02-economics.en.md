@@ -59,6 +59,7 @@ Money itself is not consumption; it is a ledger recording who has delivered cons
 - The more of the same thing one obtains, the lower the need for one more (Theorem 8)
 - There is no effective constraint among users (Theorem 9)
 - The demand IOUs issued exceed what can be redeemed immediately on hand (Theorem 10)
+- People choose by their own benefit (borrowing Axiom 1 of psychology, Theorem 9)
 
 ## 3 Theorems
 
@@ -68,17 +69,23 @@ The purpose of production is consumption; if the purpose is not achieved, the co
 
 Investment first produces means of production, then uses them to produce goods; its endpoint is likewise consumption. So growth should be measured by what is finally consumed, not by how much production piles up.
 
+Transition: by Axiom 2, production occupies finite resources usable elsewhere; when the purpose is not achieved, that occupation becomes waste.
+
 **Falsification condition:** A production goes unconsumed for a long time yet occupies no resources that could have been used elsewhere.
 
 ### Theorem 2: When Resources Are Fully Used, Shares of Consumption Rise and Fall Against Each Other
 
 By Axiom 2, resources available in a given period are finite. When resources are fully used, one party taking more leaves less for another. When resources are idle (such as unemployment or shutdowns), increased consumption can mobilize idle resources, and others need not take less.
 
+Transition: increased consumption mobilizes idle resources only when new demand matches the type and availability of idle resources, with efficiency unchanged.
+
 **Falsification condition:** Resources are fully used and efficiency is unchanged, yet all parties' consumption increases at the same time.
 
 ### Theorem 3: Operating Income Comes from the Completion of Consumption
 
 The purpose of production is consumption. In market exchange, a consumer's payment confirms the delivery; with no one paying, operations are hard to sustain. Subsidies, inheritance, and speculative gains are transfers of claims and fall outside this theorem.
+
+Premise: this theorem concerns operations in market exchange; sustained operation must keep recovering costs and replenishing resources, and cannot consume stock without payment indefinitely.
 
 **Falsification condition:** A firm has no paying customers over the long term and no external support, yet keeps operating.
 
@@ -88,6 +95,8 @@ Premise: the records in the ledger are recognized and enforced by society.
 
 By Axiom 3, money is an IOU. By Axiom 2, resources are finite. So what is available for consumption is divided mainly according to the claims each person holds and uses. Delivery, inheritance, transfer, and institutions all change the ownership recorded in the ledger.
 
+Transition: claims must be convertible into consumption through markets or circulation channels, at broadly comparable conversion ratios across people.
+
 **Falsification condition:** The ownership of claims changes drastically, yet each person's share of consumption stays unchanged over the long term.
 
 ### Theorem 5: Borrowing Must Be Repaid by Consumption Delivered in the Future
@@ -96,11 +105,15 @@ Premise: the borrower must ultimately repay with new claims.
 
 By Axiom 3, borrowing is claiming consumption early. By Axiom 2, the world is random, and how much can be delivered in the future is uncertain. If what was borrowed does not create enough delivery capacity and there is no other source, the result is default, being borne by others, or dilution by inflation.
 
+Transition: normal repayment relies on delivering new consumption to society in the future to obtain new claims; selling stock or borrowing anew to repay old debt are only short-term paths.
+
 **Falsification condition:** The borrower has no new income or other source, the debt is neither forgiven nor diluted, yet it is repaid in full over the long term.
 
 ### Theorem 6: The Cost of Any Choice Is the Best Consumption Given Up
 
 By Axiom 2, the same time and resources can be used only once. By Axiom 1, the quality of a use is judged by the consumption it obtains. So the cost of doing one thing includes the best other consumption it could have obtained.
+
+Premise: at least two mutually exclusive alternative uses exist, and the consumption obtained from different uses can be compared in size.
 
 **Falsification condition:** One resource is used for two things at the same time, and neither is reduced.
 
@@ -110,6 +123,8 @@ Premise: the two people's opportunity costs of doing different things differ.
 
 By Theorem 6, each does what they give up least for, then exchanges at a ratio worthwhile to both, and total consumption increases.
 
+Transition: when opportunity-cost ratios differ, an exchange ratio worthwhile to both necessarily exists between them; exchange net-increases consumption only when transaction costs are smaller than the added consumption from division of labor.
+
 **Falsification condition:** Opportunity costs differ, yet after transaction costs, division of labor and exchange still cannot let either party obtain more.
 
 ### Theorem 8: Price Depends on the Need for One More, Not on Total Usefulness
@@ -117,6 +132,8 @@ By Theorem 6, each does what they give up least for, then exchanges at a ratio w
 Premise: the more of the same thing one obtains, the lower the need for one more.
 
 By Axioms 1 and 2, people exchange finite claims for the next unit of consumption. What is abundantly supplied is dispensable at the margin and cheap; what is scarce is expensive.
+
+Transition: when supply is scarce, claim holders bid against each other for the limited next unit and push the price up; when supply is abundant, price falls to what the marginal buyer will pay.
 
 **Falsification condition:** Supply increases greatly with demand conditions unchanged, yet price rises instead of falling.
 
@@ -126,6 +143,8 @@ Premise: there is no effective constraint among users.
 
 By Axiom 2, resources are finite. A user takes all the benefit and bears only a small part of the cost, so they tend to use more, until the resource is damaged.
 
+Premise: borrowing Axiom 1 of psychology, people choose by their own benefit; overuse of a resource crosses a threshold where regenerative capacity declines.
+
 **Falsification condition:** With no rules or tacit constraints at all, a common resource is still not overused over the long term.
 
 ### Theorem 10: The Value of an IOU Depends on People Believing It Can Be Redeemed
@@ -133,6 +152,8 @@ By Axiom 2, resources are finite. A user takes all the benefit and bears only a 
 Premise: the demand IOUs issued exceed what can be redeemed immediately on hand.
 
 By Axiom 3, money is an IOU. By Axiom 2, holders cannot see redemption capacity clearly. Once doubt arises, those who withdraw first get paid and those who withdraw later may get nothing, so everyone rushes to redeem.
+
+Premise: redemption is first-come, first-served, and holders know others may also redeem at the same time. When a rush to redeem causes suspension, the IOU's value collapses with it.
 
 **Falsification condition:** With no guarantee or rescue, holders generally doubt redemption capacity, yet nobody rushes to withdraw.
 

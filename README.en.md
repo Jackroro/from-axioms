@@ -95,6 +95,8 @@ Recognition criterion: what one still wants to do with nobody watching, no recog
 
 By Axiom 1, people love only themselves, and words that negate them bring painful feelings. By the corollary, feelings come before reasoning, so people first avoid the pain, then discuss right and wrong. The more criticism points at the person themselves, the more defensive they become.
 
+Transition: words negating oneself negate one's value or interests and are experienced as painful feelings; resisting is the immediate reaction of avoiding pain, with higher present priority than discussing right and wrong.
+
 **Falsification condition:** When explicitly negated, people generally check the facts first rather than defend themselves first.
 
 **Theorem 2: People Easily Take Their Own Feelings as Facts**
@@ -102,6 +104,8 @@ By Axiom 1, people love only themselves, and words that negate them bring painfu
 Premise: people usually do not notice that their information is incomplete.
 
 By Axiom 2, cognition and information are finite, so people receive only part of the world. By the premise above, the missing part does not announce its absence, so people take what they received as the whole: "I feel you look down on me" becomes "you look down on me."
+
+Transition: people take present feelings as a direct reflection of the external state; the missing part neither signals its absence nor automatically triggers checking.
 
 **Falsification condition:** Without reminders or training, people habitually check the facts before drawing conclusions.
 
@@ -111,6 +115,8 @@ Premise: imagining the future also produces present feelings.
 
 By the corollary, action is driven by feelings, depending on which feeling is stronger in the present. Reasoning alone, with feelings unchanged, usually leaves behavior unchanged. If reasoning makes a person vividly imagine the consequences and thereby changes the present feeling, behavior changes too. This is why some people can endure discomfort to prepare for an exam: the imagined result gives them a stronger feeling.
 
+Transition: reasoning that triggers no sufficiently strong present feeling cannot drive action; action changes when imagined feelings outweigh present discomfort.
+
 **Falsification condition:** The balance of present feelings does not change at all, yet behavior changes stably.
 
 **Theorem 4: The Pain of Expectation Comes from the Gap Between Result and Expectation**
@@ -118,6 +124,8 @@ By the corollary, action is driven by feelings, depending on which feeling is st
 By Axiom 1, people love themselves and therefore hold expectations for themselves; by Axiom 2, the world is random and results do not obey expectations. When the result falls below the expectation, pain arises. For the same result, higher expectations mean more pain.
 
 This theorem explains only the pain of disappointment. Direct pain such as illness is not covered.
+
+Transition: loving oneself, people set desired outcomes; results below expectation are settled as disappointment, and the larger the gap, the stronger the pain.
 
 **Falsification condition:** With the same result, people with high expectations feel no worse than people with low expectations.
 
@@ -127,6 +135,8 @@ By Axiom 1 and the corollary, people spend money, time, and energy in exchange f
 
 Feelings here mean concrete feelings one can name. Investments where one cannot say what feeling was obtained are not explained by this theorem.
 
+Transition: sustained investment requires the feeling to be repeatedly obtainable or maintainable, or the alternatives to be worse.
+
 **Falsification condition:** An investment brings no good feelings and relieves no bad feelings over the long term, yet the person does not exit when they can.
 
 **Theorem 6: Goals Achieved Only for Recognition Bring Satisfaction That Rarely Lasts**
@@ -135,11 +145,15 @@ Premise: the good feelings brought by recognition fade and need new recognition 
 
 By Axiom 3, the false self exchanges through recognition, while the true self settles in feelings. What is done only for recognition brings recognition when achieved, but the true self settles no happiness; when recognition fades, only emptiness remains. Hence the need for the next goal, and the longer this goes on, the greater the internal friction.
 
+Transition: recognition belongs to the false self's exchange and does not equal the true self's feeling settlement; long dominance by the false self keeps squeezing the true self, and internal friction grows.
+
 **Falsification condition:** Goals judged as false-self goals by the recognition criterion in Section 2 bring long-term stable happiness once achieved.
 
 **Theorem 7: People Tend to Accept Explanations That Make Them Feel Better**
 
 By Axiom 1 and the corollary, people feel first, then find reasons. When several explanations all make sense, people easily choose the one that makes them feel better.
+
+Transition: feeling better is a positive feeling; when several explanations all make sense, choosing the one that brings it accords with Axiom 1.
 
 **Falsification condition:** With equal strength of evidence, people accept explanations favorable and unfavorable to themselves at the same rate.
 
@@ -149,11 +163,15 @@ Premise: what one has invested in is counted as part of "oneself."
 
 By Axiom 1 and the premise above, giving it up means admitting that what one paid came to nothing, which feels painful, so people tend to keep investing to postpone that pain.
 
+Transition: as long as one has not given up, the possibility of recovery postpones the pain of "the loss is final"; stopping investment means admitting the loss now.
+
 **Falsification condition:** With the same prospects, people who invested more give up as easily as people who invested less.
 
 **Theorem 9: People Conform More Easily in Public Than Anonymously**
 
 By Axiom 3, the false self exchanges through recognition. Voicing a different opinion in public may lose recognition, so people tend to follow the majority.
+
+Transition: following the majority usually better preserves recognition and avoids exclusion; anonymity weakens the visibility and consequences of recognition exchange.
 
 **Falsification condition:** The rate of conformity does not differ between anonymous and public settings.
 
@@ -162,6 +180,8 @@ By Axiom 3, the false self exchanges through recognition. Voicing a different op
 Premise: people use recent common outcomes as their next expectation.
 
 By Theorem 4, when outcomes keep improving, expectations rise with them, the gap reappears, and the added happiness decreases.
+
+Transition: once the new outcome becomes the new normal, what exceeded expectations no longer exceeds them, and the added happiness decreases.
 
 **Falsification condition:** After conditions improve, happiness stays high over the long term and does not fall back.
 
@@ -285,6 +305,7 @@ Money itself is not consumption; it is a ledger recording who has delivered cons
 - The more of the same thing one obtains, the lower the need for one more (Theorem 8)
 - There is no effective constraint among users (Theorem 9)
 - The demand IOUs issued exceed what can be redeemed immediately on hand (Theorem 10)
+- People choose by their own benefit (borrowing Axiom 1 of psychology, Theorem 9)
 
 ### 3 Theorems
 
@@ -294,17 +315,23 @@ The purpose of production is consumption; if the purpose is not achieved, the co
 
 Investment first produces means of production, then uses them to produce goods; its endpoint is likewise consumption. So growth should be measured by what is finally consumed, not by how much production piles up.
 
+Transition: by Axiom 2, production occupies finite resources usable elsewhere; when the purpose is not achieved, that occupation becomes waste.
+
 **Falsification condition:** A production goes unconsumed for a long time yet occupies no resources that could have been used elsewhere.
 
 **Theorem 2: When Resources Are Fully Used, Shares of Consumption Rise and Fall Against Each Other**
 
 By Axiom 2, resources available in a given period are finite. When resources are fully used, one party taking more leaves less for another. When resources are idle (such as unemployment or shutdowns), increased consumption can mobilize idle resources, and others need not take less.
 
+Transition: increased consumption mobilizes idle resources only when new demand matches the type and availability of idle resources, with efficiency unchanged.
+
 **Falsification condition:** Resources are fully used and efficiency is unchanged, yet all parties' consumption increases at the same time.
 
 **Theorem 3: Operating Income Comes from the Completion of Consumption**
 
 The purpose of production is consumption. In market exchange, a consumer's payment confirms the delivery; with no one paying, operations are hard to sustain. Subsidies, inheritance, and speculative gains are transfers of claims and fall outside this theorem.
+
+Premise: this theorem concerns operations in market exchange; sustained operation must keep recovering costs and replenishing resources, and cannot consume stock without payment indefinitely.
 
 **Falsification condition:** A firm has no paying customers over the long term and no external support, yet keeps operating.
 
@@ -314,6 +341,8 @@ Premise: the records in the ledger are recognized and enforced by society.
 
 By Axiom 3, money is an IOU. By Axiom 2, resources are finite. So what is available for consumption is divided mainly according to the claims each person holds and uses. Delivery, inheritance, transfer, and institutions all change the ownership recorded in the ledger.
 
+Transition: claims must be convertible into consumption through markets or circulation channels, at broadly comparable conversion ratios across people.
+
 **Falsification condition:** The ownership of claims changes drastically, yet each person's share of consumption stays unchanged over the long term.
 
 **Theorem 5: Borrowing Must Be Repaid by Consumption Delivered in the Future**
@@ -322,11 +351,15 @@ Premise: the borrower must ultimately repay with new claims.
 
 By Axiom 3, borrowing is claiming consumption early. By Axiom 2, the world is random, and how much can be delivered in the future is uncertain. If what was borrowed does not create enough delivery capacity and there is no other source, the result is default, being borne by others, or dilution by inflation.
 
+Transition: normal repayment relies on delivering new consumption to society in the future to obtain new claims; selling stock or borrowing anew to repay old debt are only short-term paths.
+
 **Falsification condition:** The borrower has no new income or other source, the debt is neither forgiven nor diluted, yet it is repaid in full over the long term.
 
 **Theorem 6: The Cost of Any Choice Is the Best Consumption Given Up**
 
 By Axiom 2, the same time and resources can be used only once. By Axiom 1, the quality of a use is judged by the consumption it obtains. So the cost of doing one thing includes the best other consumption it could have obtained.
+
+Premise: at least two mutually exclusive alternative uses exist, and the consumption obtained from different uses can be compared in size.
 
 **Falsification condition:** One resource is used for two things at the same time, and neither is reduced.
 
@@ -336,6 +369,8 @@ Premise: the two people's opportunity costs of doing different things differ.
 
 By Theorem 6, each does what they give up least for, then exchanges at a ratio worthwhile to both, and total consumption increases.
 
+Transition: when opportunity-cost ratios differ, an exchange ratio worthwhile to both necessarily exists between them; exchange net-increases consumption only when transaction costs are smaller than the added consumption from division of labor.
+
 **Falsification condition:** Opportunity costs differ, yet after transaction costs, division of labor and exchange still cannot let either party obtain more.
 
 **Theorem 8: Price Depends on the Need for One More, Not on Total Usefulness**
@@ -343,6 +378,8 @@ By Theorem 6, each does what they give up least for, then exchanges at a ratio w
 Premise: the more of the same thing one obtains, the lower the need for one more.
 
 By Axioms 1 and 2, people exchange finite claims for the next unit of consumption. What is abundantly supplied is dispensable at the margin and cheap; what is scarce is expensive.
+
+Transition: when supply is scarce, claim holders bid against each other for the limited next unit and push the price up; when supply is abundant, price falls to what the marginal buyer will pay.
 
 **Falsification condition:** Supply increases greatly with demand conditions unchanged, yet price rises instead of falling.
 
@@ -352,6 +389,8 @@ Premise: there is no effective constraint among users.
 
 By Axiom 2, resources are finite. A user takes all the benefit and bears only a small part of the cost, so they tend to use more, until the resource is damaged.
 
+Premise: borrowing Axiom 1 of psychology, people choose by their own benefit; overuse of a resource crosses a threshold where regenerative capacity declines.
+
 **Falsification condition:** With no rules or tacit constraints at all, a common resource is still not overused over the long term.
 
 **Theorem 10: The Value of an IOU Depends on People Believing It Can Be Redeemed**
@@ -359,6 +398,8 @@ By Axiom 2, resources are finite. A user takes all the benefit and bears only a 
 Premise: the demand IOUs issued exceed what can be redeemed immediately on hand.
 
 By Axiom 3, money is an IOU. By Axiom 2, holders cannot see redemption capacity clearly. Once doubt arises, those who withdraw first get paid and those who withdraw later may get nothing, so everyone rushes to redeem.
+
+Premise: redemption is first-come, first-served, and holders know others may also redeem at the same time. When a rush to redeem causes suspension, the IOU's value collapses with it.
 
 **Falsification condition:** With no guarantee or rescue, holders generally doubt redemption capacity, yet nobody rushes to withdraw.
 
