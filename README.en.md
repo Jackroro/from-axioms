@@ -88,6 +88,8 @@ Recognition criterion: what one still wants to do with nobody watching, no recog
 - People usually do not notice that their information is incomplete (Theorem 2)
 - Imagining the future also produces present feelings (Theorem 3)
 - The good feelings brought by recognition fade and need new recognition to replenish them (Theorem 6)
+- What one has invested in is counted as part of "oneself" (Theorem 8)
+- People use recent common outcomes as their next expectation (Theorem 10)
 
 ### 3 Theorems
 
@@ -137,6 +139,34 @@ By Axiom 3, the false self exchanges through recognition, while the true self se
 
 **Falsification condition:** Goals judged as false-self goals by the recognition criterion in Section 2 bring long-term stable happiness once achieved.
 
+**Theorem 7: People Tend to Accept Explanations That Make Them Feel Better**
+
+By Axiom 1 and the corollary, people feel first, then find reasons. When several explanations all make sense, people easily choose the one that makes them feel better.
+
+**Falsification condition:** With equal strength of evidence, people accept explanations favorable and unfavorable to themselves at the same rate.
+
+**Theorem 8: Giving Up What One Has Invested In Is Harder Than Giving Up What One Has Not**
+
+Premise: what one has invested in is counted as part of "oneself."
+
+By Axiom 1 and the premise above, giving it up means admitting that what one paid came to nothing, which feels painful, so people tend to keep investing to postpone that pain.
+
+**Falsification condition:** With the same prospects, people who invested more give up as easily as people who invested less.
+
+**Theorem 9: People Conform More Easily in Public Than Anonymously**
+
+By Axiom 3, the false self exchanges through recognition. Voicing a different opinion in public may lose recognition, so people tend to follow the majority.
+
+**Falsification condition:** The rate of conformity does not differ between anonymous and public settings.
+
+**Theorem 10: What One Obtains Becomes the New Expectation**
+
+Premise: people use recent common outcomes as their next expectation.
+
+By Theorem 4, when outcomes keep improving, expectations rise with them, the gap reappears, and the added happiness decreases.
+
+**Falsification condition:** After conditions improve, happiness stays high over the long term and does not fall back.
+
 ### 4 Problems
 
 **Why self-discipline always fails.** By Theorem 3, the good feeling of scrolling is in the present, while the benefit of studying is in the future. If the imagined future is not vivid enough, it loses to the present.
@@ -150,6 +180,16 @@ By Axiom 3, the false self exchanges through recognition, while the true self se
 **Why people envy those nearby.** By Theorem 4, a gap hurts only when it enters one's expectations. People nearby are in similar circumstances, so their success easily raises one's own expectations.
 
 **Why success still feels empty.** By Theorem 6, if a goal was only for recognition, nothing remains once recognition fades.
+
+**Why people always have reasons when they do wrong (cognitive dissonance).** By Theorem 7, admitting error feels bad; changing the explanation is easier than changing one's view.
+
+**Why people will not let go even when they know they are losing (sunk cost).** By Theorem 8, letting go means admitting the loss now; continuing to invest postpones admitting it.
+
+**Why people go along with everyone even when they see something is wrong (conformity).** By Theorem 9, the feeling of keeping recognition is stronger than telling the truth.
+
+**Why happiness does not rise with income (hedonic adaptation).** By Theorem 10, expectations rise along with it.
+
+**Why important things get procrastinated.** By Theorems 1 and 3, the more important a thing is, the more doing it badly feels like negating oneself; avoiding it brings immediate relief.
 
 ### 5 Solutions
 
@@ -167,6 +207,14 @@ To be heard, talk about the matter first, not judge the person (Theorem 1). To g
 **For relationships**
 
 In a dispute, state feelings and facts separately: "I feel ignored" is a feeling; "you didn't reply" needs checking. (Theorem 2)
+
+**For cognitive dissonance and sunk cost** (Theorems 7 and 8): before deciding, write down "under what conditions I will stop"; when reviewing, ask "if I started from zero today, would I still choose it?"
+
+**For conformity** (Theorem 9): write opinions separately before discussion, then share them.
+
+**For hedonic adaptation** (Theorem 10): regularly look back at one's original circumstances; spend money and time on varied experiences.
+
+**For procrastination** (Theorems 1 and 3): cut the task to a size where doing it badly does not matter, and hand in a rough draft first.
 
 ### Boundaries
 
