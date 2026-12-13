@@ -40,14 +40,14 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 ## 01 Psychology
 
 | Axiom | Statement |
-| :---: | :---: |
+| :---: | :--- |
 | Axiom 1 | People love only themselves |
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | The true self and the false self settle in feelings |
 
 ### 1 Definition
 
-> **Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
+**Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
 
 ### 2 Axioms
 
@@ -134,7 +134,7 @@ The theorems in this system are tendencies, not iron laws. Not taking in critici
 
 ### In One Sentence
 
-> **People love only themselves, and what they love is the true self. Become yourself, be yourself — this is not a slogan but human nature: the false self is responsible for survival, the true self is responsible for happiness, and feelings settle the account in the end.**
+**People love only themselves, and what they love is the true self. Become yourself, be yourself — this is not a slogan but human nature: the false self is responsible for survival, the true self is responsible for happiness, and feelings settle the account in the end.**
 
 
 [Back to contents](#from-axioms)
@@ -144,14 +144,14 @@ The theorems in this system are tendencies, not iron laws. Not taking in critici
 ## 02 Economics
 
 | Axiom | Statement |
-| :---: | :---: |
+| :---: | :--- |
 | Axiom 1 | The purpose of production is consumption |
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | Money is a ledger, that is, an IOU |
 
 ### 1 Definition
 
-> **Economics is the process by which finite resources become consumption, and the allocation of who gets that consumption along the way.**
+**Economics is the process by which finite resources become consumption, and the allocation of who gets that consumption along the way.**
 
 ### 2 Axioms
 
@@ -253,6 +253,6 @@ This system explains direction, not quantities or timing. Exactly how much price
 
 ### In One Sentence
 
-> **The economy does not lack production; it lacks someone to consume after production. If the cycle connects, the economy lives; if it does not, the more production, the greater the waste.**
+**The economy does not lack production; it lacks someone to consume after production. If the cycle connects, the economy lives; if it does not, the more production, the greater the waste.**
 
 [Back to contents](#from-axioms)

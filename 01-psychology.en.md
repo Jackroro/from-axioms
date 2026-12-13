@@ -3,14 +3,14 @@
 # 01 Psychology
 
 | Axiom | Statement |
-| :---: | :---: |
+| :---: | :--- |
 | Axiom 1 | People love only themselves |
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | The true self and the false self settle in feelings |
 
 ## 1 Definition
 
-> **Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
+**Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
 
 ## 2 Axioms
 
@@ -97,4 +97,4 @@ The theorems in this system are tendencies, not iron laws. Not taking in critici
 
 ## In One Sentence
 
-> **People love only themselves, and what they love is the true self. Become yourself, be yourself — this is not a slogan but human nature: the false self is responsible for survival, the true self is responsible for happiness, and feelings settle the account in the end.**
+**People love only themselves, and what they love is the true self. Become yourself, be yourself — this is not a slogan but human nature: the false self is responsible for survival, the true self is responsible for happiness, and feelings settle the account in the end.**
