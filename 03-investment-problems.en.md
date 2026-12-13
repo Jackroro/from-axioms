@@ -1,4 +1,4 @@
-[中文](03-%E6%8A%95%E8%B5%84.md) | [English](03-investment.en.md)
+[中文](03-%E6%8A%95%E8%B5%84%E9%97%AE%E9%A2%98.md) | [English](03-investment-problems.en.md)
 
 # 03 Investment Problems
 

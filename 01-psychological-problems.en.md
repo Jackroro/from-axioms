@@ -1,4 +1,4 @@
-[中文](01-%E5%BF%83%E7%90%86.md) | [English](01-psychology.en.md)
+[中文](01-%E5%BF%83%E7%90%86%E9%97%AE%E9%A2%98.md) | [English](01-psychological-problems.en.md)
 
 # 01 Psychological Problems
 
