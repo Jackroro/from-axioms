@@ -83,9 +83,11 @@ Recognition criterion: what one still wants to do with nobody watching, no recog
 
 **Auxiliary premises** (not axioms; stated explicitly where a theorem depends on them):
 
-- People usually do not notice that their information is incomplete (Theorem 2)
+- Negation of one's value or interests is experienced as painful feelings (Theorem 1)
+- People usually do not notice that their information is incomplete, and take present feelings as a direct reflection of the external state (Theorem 2)
 - Imagining the future also produces present feelings (Theorem 3)
-- The good feelings brought by recognition fade and need new recognition to replenish them (Theorem 6)
+- Results below expectation are settled as disappointment, and the larger the gap, the stronger the pain (Theorem 4)
+- The good feelings brought by recognition fade and need new recognition to replenish them; the true self's satisfaction does not depend on external supply, as the activity itself keeps producing feelings (Theorem 6)
 - What one has invested in is counted as part of "oneself" (Theorem 8)
 - People use recent common outcomes as their next expectation (Theorem 10)
 
@@ -95,7 +97,7 @@ Recognition criterion: what one still wants to do with nobody watching, no recog
 
 By Axiom 1, people love only themselves, and words that negate them bring painful feelings. By the corollary, feelings come before reasoning, so people first avoid the pain, then discuss right and wrong. The more criticism points at the person themselves, the more defensive they become.
 
-Transition: words negating oneself negate one's value or interests and are experienced as painful feelings; resisting is the immediate reaction of avoiding pain, with higher present priority than discussing right and wrong.
+Premise: negation of one's value or interests is experienced as painful feelings. Transition: resisting is the immediate reaction of avoiding pain, with higher present priority than discussing right and wrong.
 
 **Falsification condition:** When explicitly negated, people generally check the facts first rather than defend themselves first.
 
@@ -105,7 +107,7 @@ Premise: people usually do not notice that their information is incomplete.
 
 By Axiom 2, cognition and information are finite, so people receive only part of the world. By the premise above, the missing part does not announce its absence, so people take what they received as the whole: "I feel you look down on me" becomes "you look down on me."
 
-Transition: people take present feelings as a direct reflection of the external state; the missing part neither signals its absence nor automatically triggers checking.
+Premise: people take present feelings as a direct reflection of the external state. Transition: the missing part neither signals its absence nor automatically triggers checking.
 
 **Falsification condition:** Without reminders or training, people habitually check the facts before drawing conclusions.
 
@@ -125,7 +127,7 @@ By Axiom 1, people love themselves and therefore hold expectations for themselve
 
 This theorem explains only the pain of disappointment. Direct pain such as illness is not covered.
 
-Transition: loving oneself, people set desired outcomes; results below expectation are settled as disappointment, and the larger the gap, the stronger the pain.
+Transition: loving oneself, people set desired outcomes. Premise: results below expectation are settled as disappointment, and the larger the gap, the stronger the pain.
 
 **Falsification condition:** With the same result, people with high expectations feel no worse than people with low expectations.
 
@@ -181,7 +183,7 @@ Premise: people use recent common outcomes as their next expectation.
 
 By Theorem 4, when outcomes keep improving, expectations rise with them, the gap reappears, and the added happiness decreases.
 
-Transition: once the new outcome becomes the new normal, what exceeded expectations no longer exceeds them, and the added happiness decreases.
+Transition: once the new outcome becomes the new normal, what exceeded expectations no longer exceeds them, and the added happiness decreases. This theorem concerns improvement in external outcomes; feelings continuously produced by true-self activity itself (Theorem 6) do not rely on exceeding expectations and are not covered here.
 
 **Falsification condition:** After conditions improve, happiness stays high over the long term and does not fall back.
 
@@ -299,13 +301,14 @@ Money itself is not consumption; it is a ledger recording who has delivered cons
 **Auxiliary premises** (not axioms; stated explicitly where a theorem depends on them):
 
 - People's abilities differ (division of labor and exchange)
-- The records in the ledger are recognized and enforced by society (Theorem 4)
+- This theorem concerns operations in market exchange; sustained operation must keep recovering costs and replenishing resources (Theorem 3)
+- The records in the ledger are recognized and enforced by society, and claims are convertible into consumption at broadly comparable ratios (Theorem 4)
 - The borrower must ultimately repay with new claims (Theorem 5)
+- At least two mutually exclusive alternative uses exist, and the consumption obtained from different uses can be compared in size (Theorem 6)
 - The two people's opportunity costs of doing different things differ (Theorem 7)
 - The more of the same thing one obtains, the lower the need for one more (Theorem 8)
-- There is no effective constraint among users (Theorem 9)
-- The demand IOUs issued exceed what can be redeemed immediately on hand (Theorem 10)
-- People choose by their own benefit (borrowing Axiom 1 of psychology, Theorem 9)
+- There is no effective constraint among users, who tend to choose what is immediately advantageous to themselves; the resource regenerates at a finite speed (Theorem 9)
+- The demand IOUs issued exceed what can be redeemed immediately on hand, and redemption is first-come, first-served (Theorem 10)
 
 ### 3 Theorems
 
@@ -341,7 +344,7 @@ Premise: the records in the ledger are recognized and enforced by society.
 
 By Axiom 3, money is an IOU. By Axiom 2, resources are finite. So what is available for consumption is divided mainly according to the claims each person holds and uses. Delivery, inheritance, transfer, and institutions all change the ownership recorded in the ledger.
 
-Transition: claims must be convertible into consumption through markets or circulation channels, at broadly comparable conversion ratios across people.
+Premise: claims are convertible into consumption through markets or circulation channels, at broadly comparable conversion ratios across people.
 
 **Falsification condition:** The ownership of claims changes drastically, yet each person's share of consumption stays unchanged over the long term.
 
@@ -389,7 +392,7 @@ Premise: there is no effective constraint among users.
 
 By Axiom 2, resources are finite. A user takes all the benefit and bears only a small part of the cost, so they tend to use more, until the resource is damaged.
 
-Premise: borrowing Axiom 1 of psychology, people choose by their own benefit; overuse of a resource crosses a threshold where regenerative capacity declines.
+Premise: users tend to choose what is immediately advantageous to themselves; the resource regenerates at a finite speed.
 
 **Falsification condition:** With no rules or tacit constraints at all, a common resource is still not overused over the long term.
 

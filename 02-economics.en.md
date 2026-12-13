@@ -53,13 +53,14 @@ Money itself is not consumption; it is a ledger recording who has delivered cons
 **Auxiliary premises** (not axioms; stated explicitly where a theorem depends on them):
 
 - People's abilities differ (division of labor and exchange)
-- The records in the ledger are recognized and enforced by society (Theorem 4)
+- This theorem concerns operations in market exchange; sustained operation must keep recovering costs and replenishing resources (Theorem 3)
+- The records in the ledger are recognized and enforced by society, and claims are convertible into consumption at broadly comparable ratios (Theorem 4)
 - The borrower must ultimately repay with new claims (Theorem 5)
+- At least two mutually exclusive alternative uses exist, and the consumption obtained from different uses can be compared in size (Theorem 6)
 - The two people's opportunity costs of doing different things differ (Theorem 7)
 - The more of the same thing one obtains, the lower the need for one more (Theorem 8)
-- There is no effective constraint among users (Theorem 9)
-- The demand IOUs issued exceed what can be redeemed immediately on hand (Theorem 10)
-- People choose by their own benefit (borrowing Axiom 1 of psychology, Theorem 9)
+- There is no effective constraint among users, who tend to choose what is immediately advantageous to themselves; the resource regenerates at a finite speed (Theorem 9)
+- The demand IOUs issued exceed what can be redeemed immediately on hand, and redemption is first-come, first-served (Theorem 10)
 
 ## 3 Theorems
 
@@ -95,7 +96,7 @@ Premise: the records in the ledger are recognized and enforced by society.
 
 By Axiom 3, money is an IOU. By Axiom 2, resources are finite. So what is available for consumption is divided mainly according to the claims each person holds and uses. Delivery, inheritance, transfer, and institutions all change the ownership recorded in the ledger.
 
-Transition: claims must be convertible into consumption through markets or circulation channels, at broadly comparable conversion ratios across people.
+Premise: claims are convertible into consumption through markets or circulation channels, at broadly comparable conversion ratios across people.
 
 **Falsification condition:** The ownership of claims changes drastically, yet each person's share of consumption stays unchanged over the long term.
 
@@ -143,7 +144,7 @@ Premise: there is no effective constraint among users.
 
 By Axiom 2, resources are finite. A user takes all the benefit and bears only a small part of the cost, so they tend to use more, until the resource is damaged.
 
-Premise: borrowing Axiom 1 of psychology, people choose by their own benefit; overuse of a resource crosses a threshold where regenerative capacity declines.
+Premise: users tend to choose what is immediately advantageous to themselves; the resource regenerates at a finite speed.
 
 **Falsification condition:** With no rules or tacit constraints at all, a common resource is still not overused over the long term.
 
