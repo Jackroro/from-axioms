@@ -15,7 +15,8 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 3. Audit: Check every theorem to see whether it uses the axioms or smuggles in a new premise. New premises must be stated explicitly, or the claim is downgraded to a reflection.
 4. Application: Use theorems to explain phenomena, predict the future, and propose solutions.
 
-## Contents
+<details>
+<summary><strong>Contents</strong></summary>
 
 - [Economics](#economics)
   - [Definition](#definition)
@@ -51,6 +52,8 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
   - [Solutions](#solutions-1)
   - [Boundaries](#boundaries-1)
   - [In One Sentence](#in-one-sentence-1)
+
+</details>
 
 ## Economics
 
