@@ -6,7 +6,7 @@ Dissecting the laws of each major discipline from first principles: induce axiom
 
 > **All laws exist to predict the future and solve problems.**
 
-Every discipline follows the same structure: definition, axioms, theorems, phenomena, predictions. The first four steps are means; prediction and solution are the purpose. A law that cannot explain phenomena, predict the future, or solve problems is useless.
+Every discipline follows the same structure: definition, axioms, theorems, problems, solutions. The first four steps are means; solutions are the purpose. A law that cannot explain phenomena, predict the future, or solve problems is useless.
 
 Axioms cannot be proved. They can only be thought through and induced by oneself. Anything that can be derived from existing axioms must not pose as a new axiom; anything that can still be questioned one level further has not yet been induced down to the level of an axiom.
 
@@ -24,14 +24,14 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
   - [Definition](#definition)
   - [Axioms](#inducing-the-axioms)
   - [Theorems](#deducing-the-theorems)
-  - [Phenomena](#explaining-phenomena)
-  - [Predictions & Solutions](#predictions)
+  - [Problems](#problems)
+  - [Solutions](#solutions)
 - [02 Economics](#02-economics)
   - [Definition](#definition-1)
   - [Axioms](#inducing-the-axioms-1)
   - [Theorems](#deducing-the-theorems-1)
-  - [Phenomena](#explaining-phenomena-1)
-  - [Predictions & Solutions](#predictions-1)
+  - [Problems](#problems-1)
+  - [Solutions](#solutions-1)
 
 </details>
 
@@ -97,7 +97,7 @@ By Axiom 1, people love themselves and therefore have expectations of themselves
 
 By Axiom 1 and the corollary that feelings come before reasoning, when people spend money, time, and energy, what they buy is always their own feelings: comfort, safety, approval, being loved. Products sell feelings, reasoning sells peace of mind, companionship sells not being alone. Whoever can steadily provide a certain feeling will keep receiving sustained investment.
 
-### Explaining Phenomena
+### Problems
 
 **Why self-discipline always fails.** By Theorem 3, staying up late and scrolling feel good in the present moment, while studying and sleeping early feel bad in the present moment. Reasoning stands in the future, feelings stand in the present, and action obeys the present. Self-discipline that relies on willpower against feelings is bound to repeat its failure.
 
@@ -109,7 +109,7 @@ By Axiom 1 and the corollary that feelings come before reasoning, when people sp
 
 **Why envy happens only toward people nearby.** By Theorem 4, pain comes from the gap. A stranger's success does not enter one's own coordinate system of expectations, while the success of someone nearby directly widens the gap. The closer the person, the stronger the feeling of the gap.
 
-### Predictions
+### Solutions
 
 1. If reasoning alone is used without changing feelings, behavior must relapse to the position feelings decide; if feelings change, behavior must change with them.
 2. If the supply of a certain feeling is cut off, investment must shift to wherever a similar feeling can be provided; if the supply is stable, the investment must continue.
@@ -207,7 +207,7 @@ From this it follows: commerce is the greatest charity. First set the standard o
 
 By Theorem 1, production without consumption is waste. So however much production piles up, the part that is not consumed does not count as growth. Real growth is more production being consumed: forms that fit needs better, less loss, a faster cycle. Production without consumption, however large the numbers on the books, is only waste growing larger.
 
-### Explaining Phenomena
+### Problems
 
 **Inflation.** By Axiom 3, money is a ledger. When the numbers in the ledger grow faster than completed consumption, each unit of IOU can claim less consumption, and prices rise. Printing money does not create consumption; it only dilutes IOUs. The essence of inflation is ledger numbers detaching from real consumption.
 
@@ -219,7 +219,7 @@ By Theorem 1, production without consumption is waste. So however much productio
 
 **The business cycle.** By Theorem 2, the endpoint of investment is consumption, but consumption lies in the future and judgment relies on prediction. When predictions are optimistic, production expands; if consumption does not keep up, inventory, losses, and contraction follow; when contraction goes too far and consumption recovers, expansion begins again. The cycle is the necessary result of production and consumption being out of sync in time: production happens now, verification happens in the future, and uncertainty lies in between.
 
-### Predictions
+### Solutions
 
 1. If the numbers in the ledger keep growing faster than completed consumption, prices must rise; if the two grow in sync, prices must stay stable.
 2. If production expands detached from consumption, inventory, price cuts, and losses must follow in sequence, until capacity exits; if the expansion is verified by consumption, they will not.

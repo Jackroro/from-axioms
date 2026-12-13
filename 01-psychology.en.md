@@ -60,7 +60,7 @@ By Axiom 1, people love themselves and therefore have expectations of themselves
 
 By Axiom 1 and the corollary that feelings come before reasoning, when people spend money, time, and energy, what they buy is always their own feelings: comfort, safety, approval, being loved. Products sell feelings, reasoning sells peace of mind, companionship sells not being alone. Whoever can steadily provide a certain feeling will keep receiving sustained investment.
 
-## Explaining Phenomena
+## Problems
 
 **Why self-discipline always fails.** By Theorem 3, staying up late and scrolling feel good in the present moment, while studying and sleeping early feel bad in the present moment. Reasoning stands in the future, feelings stand in the present, and action obeys the present. Self-discipline that relies on willpower against feelings is bound to repeat its failure.
 
@@ -72,7 +72,7 @@ By Axiom 1 and the corollary that feelings come before reasoning, when people sp
 
 **Why envy happens only toward people nearby.** By Theorem 4, pain comes from the gap. A stranger's success does not enter one's own coordinate system of expectations, while the success of someone nearby directly widens the gap. The closer the person, the stronger the feeling of the gap.
 
-## Predictions
+## Solutions
 
 1. If reasoning alone is used without changing feelings, behavior must relapse to the position feelings decide; if feelings change, behavior must change with them.
 2. If the supply of a certain feeling is cut off, investment must shift to wherever a similar feeling can be provided; if the supply is stable, the investment must continue.
