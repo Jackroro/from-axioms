@@ -8,6 +8,8 @@
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | Money is a ledger, that is, an IOU |
 
+**The economy does not lack production; it lacks someone to consume after production. When the cycle connects, the economy lives; when it does not, more production means more waste.**
+
 ## 1 Definition
 
 **Economics is the process by which finite resources become consumption, and the allocation of who receives that consumption.**
@@ -213,6 +215,3 @@ This system explains direction, not quantities or timing. How much prices rise, 
 
 Author's view: commerce is the greatest charity. Firms obtain income by first satisfying others' needs, then invest that income in the next round and keep expanding. "Charity" here means satisfying needs, not giving for free, so this is not listed as a theorem.
 
-## In One Sentence
-
-**The economy does not lack production; it lacks someone to consume after production. When the cycle connects, the economy lives; when it does not, more production means more waste.**

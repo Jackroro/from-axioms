@@ -52,6 +52,8 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | The true self and the false self settle in feelings |
 
+**People love only themselves, and what they love is the true self. Becoming yourself is not a slogan but human nature: the false self is responsible for survival, the true self for happiness, and feelings settle the account in the end.**
+
 ### 1 Definition
 
 **Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
@@ -247,9 +249,6 @@ In a dispute, state feelings and facts separately: "I feel ignored" is a feeling
 
 The theorems of this system are tendencies, not iron laws; training and environment can change default reactions. The theorems explain direction, not intensity or timing. This system does not replace medicine or psychotherapy; serious pain needs professional help.
 
-### In One Sentence
-
-**People love only themselves, and what they love is the true self. Becoming yourself is not a slogan but human nature: the false self is responsible for survival, the true self for happiness, and feelings settle the account in the end.**
 
 [Back to contents](#from-axioms)
 
@@ -262,6 +261,8 @@ The theorems of this system are tendencies, not iron laws; training and environm
 | Axiom 1 | The purpose of production is consumption |
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | Money is a ledger, that is, an IOU |
+
+**The economy does not lack production; it lacks someone to consume after production. When the cycle connects, the economy lives; when it does not, more production means more waste.**
 
 ### 1 Definition
 
@@ -468,9 +469,6 @@ This system explains direction, not quantities or timing. How much prices rise, 
 
 Author's view: commerce is the greatest charity. Firms obtain income by first satisfying others' needs, then invest that income in the next round and keep expanding. "Charity" here means satisfying needs, not giving for free, so this is not listed as a theorem.
 
-### In One Sentence
-
-**The economy does not lack production; it lacks someone to consume after production. When the cycle connects, the economy lives; when it does not, more production means more waste.**
 
 [Back to contents](#from-axioms)
 
@@ -483,6 +481,8 @@ Author's view: commerce is the greatest charity. Firms obtain income by first sa
 | Axiom 1 | Everyone invests to make money |
 | Axiom 2 | Buying is for getting more money later |
 | Axiom 3 | Consensus decides price, and consensus is decided by the number and quality of people |
+
+**Everyone invests to make money, buying is for getting more money later, and price is decided by the number and quality of the consensus group. Before buying, first find who will pay; if you cannot find them, you are the one who pays.**
 
 ### 1 Definition
 
@@ -601,8 +601,5 @@ When selling, look at only one thing: is the taking group still growing, or has 
 
 This system covers only investment aimed at making money; hedging, tax avoidance, and buying control are outside it. It explains direction, not price or timing. The number and quality of a consensus group indicators can be tracked beforehand, but they lag and are incomplete; beforehand, only the trend can be judged. It is not investment advice; if the judgment is wrong, the money lost is your own.
 
-### In One Sentence
-
-**Everyone invests to make money, buying is for getting more money later, and price is decided by the number and quality of the consensus group. Before buying, first find who will pay; if you cannot find them, you are the one who pays.**
 
 [Back to contents](#from-axioms)

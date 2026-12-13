@@ -8,6 +8,8 @@
 | Axiom 2 | Resources are finite, and the world is random |
 | Axiom 3 | The true self and the false self settle in feelings |
 
+**People love only themselves, and what they love is the true self. Becoming yourself is not a slogan but human nature: the false self is responsible for survival, the true self for happiness, and feelings settle the account in the end.**
+
 ## 1 Definition
 
 **Psychology is the process by which a person, in order to love themselves, perceives the world, makes judgments, and takes action.**
@@ -203,6 +205,3 @@ In a dispute, state feelings and facts separately: "I feel ignored" is a feeling
 
 The theorems of this system are tendencies, not iron laws; training and environment can change default reactions. The theorems explain direction, not intensity or timing. This system does not replace medicine or psychotherapy; serious pain needs professional help.
 
-## In One Sentence
-
-**People love only themselves, and what they love is the true self. Becoming yourself is not a slogan but human nature: the false self is responsible for survival, the true self for happiness, and feelings settle the account in the end.**

@@ -8,6 +8,8 @@
 | Axiom 2 | Buying is for getting more money later |
 | Axiom 3 | Consensus decides price, and consensus is decided by the number and quality of people |
 
+**Everyone invests to make money, buying is for getting more money later, and price is decided by the number and quality of the consensus group. Before buying, first find who will pay; if you cannot find them, you are the one who pays.**
+
 ## 1 Definition
 
 **Investment is putting out money now to buy something, in order to get more money later.**
@@ -125,6 +127,3 @@ When selling, look at only one thing: is the taking group still growing, or has 
 
 This system covers only investment aimed at making money; hedging, tax avoidance, and buying control are outside it. It explains direction, not price or timing. The number and quality of a consensus group indicators can be tracked beforehand, but they lag and are incomplete; beforehand, only the trend can be judged. It is not investment advice; if the judgment is wrong, the money lost is your own.
 
-## In One Sentence
-
-**Everyone invests to make money, buying is for getting more money later, and price is decided by the number and quality of the consensus group. Before buying, first find who will pay; if you cannot find them, you are the one who pays.**
