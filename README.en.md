@@ -284,6 +284,10 @@ Money itself is not consumption; it is a ledger recording who has delivered cons
 - People's abilities differ (division of labor and exchange)
 - The records in the ledger are recognized and enforced by society (Theorem 4)
 - The borrower must ultimately repay with new claims (Theorem 5)
+- The two people's opportunity costs of doing different things differ (Theorem 7)
+- The more of the same thing one obtains, the lower the need for one more (Theorem 8)
+- There is no effective constraint among users (Theorem 9)
+- The demand IOUs issued exceed what can be redeemed immediately on hand (Theorem 10)
 
 ### 3 Theorems
 
@@ -323,6 +327,44 @@ By Axiom 3, borrowing is claiming consumption early. By Axiom 2, the world is ra
 
 **Falsification condition:** The borrower has no new income or other source, the debt is neither forgiven nor diluted, yet it is repaid in full over the long term.
 
+**Theorem 6: The Cost of Any Choice Is the Best Consumption Given Up**
+
+By Axiom 2, the same time and resources can be used only once. By Axiom 1, the quality of a use is judged by the consumption it obtains. So the cost of doing one thing includes the best other consumption it could have obtained.
+
+**Falsification condition:** One resource is used for two things at the same time, and neither is reduced.
+
+**Theorem 7: A Person Better at Everything and a Person Worse at Everything Can Still Both Gain from Exchange**
+
+Premise: the two people's opportunity costs of doing different things differ.
+
+By Theorem 6, each does what they give up least for, then exchanges at a ratio worthwhile to both, and total consumption increases.
+
+**Falsification condition:** Opportunity costs differ, yet after transaction costs, division of labor and exchange still cannot let either party obtain more.
+
+**Theorem 8: Price Depends on the Need for One More, Not on Total Usefulness**
+
+Premise: the more of the same thing one obtains, the lower the need for one more.
+
+By Axioms 1 and 2, people exchange finite claims for the next unit of consumption. What is abundantly supplied is dispensable at the margin and cheap; what is scarce is expensive.
+
+**Falsification condition:** Supply increases greatly with demand conditions unchanged, yet price rises instead of falling.
+
+**Theorem 9: Resources Where Benefits Go to Oneself and Costs Are Shared by All Are Easily Overused**
+
+Premise: there is no effective constraint among users.
+
+By Axiom 2, resources are finite. A user takes all the benefit and bears only a small part of the cost, so they tend to use more, until the resource is damaged.
+
+**Falsification condition:** With no rules or tacit constraints at all, a common resource is still not overused over the long term.
+
+**Theorem 10: The Value of an IOU Depends on People Believing It Can Be Redeemed**
+
+Premise: the demand IOUs issued exceed what can be redeemed immediately on hand.
+
+By Axiom 3, money is an IOU. By Axiom 2, holders cannot see redemption capacity clearly. Once doubt arises, those who withdraw first get paid and those who withdraw later may get nothing, so everyone rushes to redeem.
+
+**Falsification condition:** With no guarantee or rescue, holders generally doubt redemption capacity, yet nobody rushes to withdraw.
+
 ### 4 Problems
 
 **Inflation.** One side is the ledger: by Axiom 3, when IOUs spent grow faster than what can be consumed, prices tend to rise. IOUs saved and unspent have little effect. The other side is supply: by Axiom 2, disasters, reduced output, and supply cuts shrink what can be consumed; money does not increase, yet prices still rise.
@@ -334,6 +376,16 @@ By Axiom 3, borrowing is claiming consumption early. By Axiom 2, the world is ra
 **The wealth gap.** By Theorems 3 and 4, those who keep completing consumption for more people accumulate more claims; inheritance, monopoly, and institutions widen or narrow the gap.
 
 **The business cycle.** Production is in the present, consumption in the future. By Axiom 2, predictions err: optimism over-expands, producing inventory and contraction; over-contraction leads to expansion again. Borrowing, by Theorem 5, amplifies these swings.
+
+**Why air is important yet free, while diamonds are of little use yet expensive (the water-diamond paradox).** By Theorem 8, price depends on the need for one more and on scarcity.
+
+**Why exchange with others even when better at everything (comparative advantage).** By Theorem 7, time is finite and should be used where one gives up least and obtains most in return.
+
+**Why fish in the sea keep getting scarcer (the tragedy of the commons).** By Theorem 9, the benefit of catching less goes to everyone, while the benefit of catching more goes to oneself.
+
+**Why a bank with no problems can still be brought down by a run (bank runs).** By Theorem 10, everyone worries others will withdraw first, and the worry itself creates the redemption difficulty.
+
+**Why everyone saving makes everyone poorer (the paradox of thrift).** By Theorems 2 and 3, when resources are idle and everyone spends less together, others' income falls and they spend still less. When resources are fully used and savings can become investment, the conclusion need not hold.
 
 ### 5 Solutions
 
@@ -351,6 +403,14 @@ By Axiom 3, borrowing is claiming consumption early. By Axiom 2, the world is ra
 
 1. To raise income, first find out who is willing to pay for what you do. (Theorem 3)
 2. Before borrowing, ask: which future income repays this, and what if that income falls through? (Theorem 5)
+
+**For choices** (Theorems 6 and 7): when comparing options, write down the best option given up; exchange away what one does slowly and at high cost.
+
+**For the tragedy of the commons** (Theorem 9): limit the total, clarify use rights, or have users jointly set rules and supervise them.
+
+**For bank runs** (Theorem 10): deposit insurance, a lender of last resort, and sufficient reserves; the cost is possibly encouraging risk-taking, which needs regulation alongside.
+
+**For the paradox of thrift** (Theorems 2 and 3): when idleness is obvious, those with spare capacity increase spending or investment.
 
 ### Boundaries
 
