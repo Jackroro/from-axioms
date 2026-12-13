@@ -78,7 +78,6 @@ By Axiom 1 and the corollary that feelings come before reasoning, when people sp
 2. If the supply of a certain feeling is cut off, investment must shift to wherever a similar feeling can be provided; if the supply is stable, the investment must continue.
 3. If expectations stay above feelings, pain must persist; if expectations fall to the level of feelings, pain must disappear, while the event itself remains unchanged.
 
-## Solutions
 
 **For yourself:** To change behavior, first change feelings; bind good behavior to immediate good feelings. When in pain, first check your expectations: where is the gap, and can the expectations come down?
 

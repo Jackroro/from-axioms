@@ -92,7 +92,6 @@ By Theorem 1, production without consumption is waste. So however much productio
 2. If production expands detached from consumption, inventory, price cuts, and losses must follow in sequence, until capacity exits; if the expansion is verified by consumption, they will not.
 3. If the share of inefficient consumption keeps rising, other shares of consumption must fall; stimulating consumption alone without reducing inefficient spending must fail to last.
 
-## Solutions
 
 **For organizations:** Reduce inefficient consumption and leave the share for effective consumption. Verify investment by the future consumption it brings back, not by the amount put in.
 

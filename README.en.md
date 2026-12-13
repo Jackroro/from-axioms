@@ -115,7 +115,6 @@ By Axiom 1 and the corollary that feelings come before reasoning, when people sp
 2. If the supply of a certain feeling is cut off, investment must shift to wherever a similar feeling can be provided; if the supply is stable, the investment must continue.
 3. If expectations stay above feelings, pain must persist; if expectations fall to the level of feelings, pain must disappear, while the event itself remains unchanged.
 
-### Solutions
 
 **For yourself:** To change behavior, first change feelings; bind good behavior to immediate good feelings. When in pain, first check your expectations: where is the gap, and can the expectations come down?
 
@@ -219,13 +218,11 @@ By Theorem 1, production without consumption is waste. So however much productio
 
 **The business cycle.** By Theorem 2, the endpoint of investment is consumption, but consumption lies in the future and judgment relies on prediction. When predictions are optimistic, production expands; if consumption does not keep up, inventory, losses, and contraction follow; when contraction goes too far and consumption recovers, expansion begins again. The cycle is the necessary result of production and consumption being out of sync in time: production happens now, verification happens in the future, and uncertainty lies in between.
 
-### Solutions
 
 1. If the numbers in the ledger keep growing faster than completed consumption, prices must rise; if the two grow in sync, prices must stay stable.
 2. If production expands detached from consumption, inventory, price cuts, and losses must follow in sequence, until capacity exits; if the expansion is verified by consumption, they will not.
 3. If the share of inefficient consumption keeps rising, other shares of consumption must fall; stimulating consumption alone without reducing inefficient spending must fail to last.
 
-### Solutions
 
 **For organizations:** Reduce inefficient consumption and leave the share for effective consumption. Verify investment by the future consumption it brings back, not by the amount put in.
 
