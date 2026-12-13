@@ -17,8 +17,6 @@ Axioms cannot be proved. They can only be thought through and induced by oneself
 3. **Audit**: Check every theorem to see whether it uses the axioms or smuggles in a new premise. New premises must be stated explicitly, or the claim is downgraded to a reflection.
 4. **Application**: Use theorems to explain phenomena, predict the future, and propose solutions.
 
-Prediction record: [predictions.en.md](predictions.en.md)
-
 <details>
 <summary><strong>Contents</strong></summary>
 
@@ -133,7 +131,7 @@ Feelings here mean concrete feelings one can name. Investments where one cannot 
 
 **Theorem 6: Goals Achieved Only for Recognition Bring Satisfaction That Rarely Lasts**
 
-Premise: the good feelings brought by recognition fade and need new recognition to replenish them.
+Premise: the good feelings brought by recognition fade and need new recognition to replenish them; the true self's satisfaction does not depend on external supply, as the activity itself keeps producing feelings.
 
 By Axiom 3, the false self exchanges through recognition, while the true self settles in feelings. What is done only for recognition brings recognition when achieved, but the true self settles no happiness; when recognition fades, only emptiness remains. Hence the need for the next goal, and the longer this goes on, the greater the internal friction.
 
@@ -280,7 +278,6 @@ Money itself is not consumption; it is a ledger recording who has delivered cons
 
 **Auxiliary premises** (not axioms; stated explicitly where a theorem depends on them):
 
-- Everything is energy; production only changes form (Axiom 1)
 - People's abilities differ (division of labor and exchange)
 - The records in the ledger are recognized and enforced by society (Theorem 4)
 - The borrower must ultimately repay with new claims (Theorem 5)

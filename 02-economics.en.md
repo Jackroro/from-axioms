@@ -52,7 +52,6 @@ Money itself is not consumption; it is a ledger recording who has delivered cons
 
 **Auxiliary premises** (not axioms; stated explicitly where a theorem depends on them):
 
-- Everything is energy; production only changes form (Axiom 1)
 - People's abilities differ (division of labor and exchange)
 - The records in the ledger are recognized and enforced by society (Theorem 4)
 - The borrower must ultimately repay with new claims (Theorem 5)

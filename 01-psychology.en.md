@@ -94,7 +94,7 @@ Feelings here mean concrete feelings one can name. Investments where one cannot 
 
 ### Theorem 6: Goals Achieved Only for Recognition Bring Satisfaction That Rarely Lasts
 
-Premise: the good feelings brought by recognition fade and need new recognition to replenish them.
+Premise: the good feelings brought by recognition fade and need new recognition to replenish them; the true self's satisfaction does not depend on external supply, as the activity itself keeps producing feelings.
 
 By Axiom 3, the false self exchanges through recognition, while the true self settles in feelings. What is done only for recognition brings recognition when achieved, but the true self settles no happiness; when recognition fades, only emptiness remains. Hence the need for the next goal, and the longer this goes on, the greater the internal friction.
 
