@@ -431,7 +431,7 @@ Premise: redemption is first-come, first-served, and holders know others may als
 
 **Why fish in the sea keep getting scarcer (the tragedy of the commons).** By Theorem 9, the benefit of catching less goes to everyone, while the benefit of catching more goes to oneself.
 
-**Why a bank with no problems can still be brought down by a run (bank runs).** By Theorem 10, everyone worries others will withdraw first, and the worry itself creates the redemption difficulty.
+**Why a bank with no problems can still be brought down by a run (bank runs).** Loans create deposits: deposits are IOUs redeemable on demand, while loans take years to repay, and the cash a bank holds is far less than its total deposits. If everyone redeems at once, the books may show no loss, but liquidity breaks first. By Theorem 10, the worry that others will withdraw first triggers the redemption difficulty. Deposit insurance and a lender of last resort are patches for this structure.
 
 **Why everyone saving makes everyone poorer (the paradox of thrift).** By Theorems 2 and 3, when resources are idle and everyone spends less together, others' income falls and they spend still less. When resources are fully used and savings can become investment, the conclusion need not hold.
 
