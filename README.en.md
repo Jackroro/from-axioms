@@ -530,7 +530,7 @@ Consensus includes use value and other value. Number is how many people recogniz
 **Theorem 1: The money made can only come from a buyer who takes it off your hands, or from cash flow.**
 By Axioms 1 and 2, profit is the money received later minus the money put out now. The money received later has only two sources: selling to someone who takes it, or the asset paying out itself. With neither source, paper profit does not exist.
 
-**Falsification condition:** an investment with no buyer to take it and no cash flow still lets the holder receive more than the principal over the long term.
+This is an identity and cannot be falsified. Its use is to force the question: where does the money come from?
 
 **Theorem 2: In a market with no cash flow, everyone together must lose.**
 By Axiom 2, with no dividends, rent, or other outside money coming in, every gain comes from someone else's pocket; after trading costs, the total is negative. That is a casino.
@@ -538,7 +538,7 @@ By Axiom 2, with no dividends, rent, or other outside money coming in, every gai
 This is an accounting identity and cannot be falsified. Its use is to force the question: where does the money come from?
 
 **Theorem 3: When supply is unchanged, price rises and falls are rises and falls in the number and quality of the consensus group.**
-By Axiom 3, when the people who recognize it become more numerous, richer, and hold longer, price rises; when people leave, money shrinks, and holding weakens, price falls. Number and quality are measured by indicators other than price: number by holders, new accounts, and fund subscriptions; quality by turnover, margin balance, holding period, and how far it falls before people sell. Write the indicators down beforehand; no changing them afterward. News and fundamentals are only means of changing consensus. When supply changes, price is decided by consensus and supply together: new share issuance, too many houses built, and lab-grown diamonds are all supply changes.
+By Axiom 3, when the people who recognize it become more numerous, richer, and hold longer, price rises; when people leave, money shrinks, and holding weakens, price falls. Number and quality are measured by indicators other than price: number by holders and new accounts; quality by holding period, funds per holder, and the share who stay after a fall. Write the indicators down beforehand; no changing them afterward. News and fundamentals are only means of changing consensus. When supply changes, price is decided by consensus and supply together: new share issuance, too many houses built, and lab-grown diamonds are all supply changes.
 
 **Falsification condition:** supply is unchanged, the number and quality of the consensus group are unchanged, yet price changes greatly over the long term.
 
@@ -571,9 +571,9 @@ By Axiom 3, even a foolish consensus is consensus. It does not matter that you t
 
 **Why bitcoin is valuable.** The people who do not trust central institutions are not that numerous, but their quality is very high: they have money, they are firm, and they do not scatter after an 80 percent fall. The consensus is there, so the price is there. (Axiom 3)
 
-**Why A-shares do not make money over the long term.** A-shares do pay dividends, about 2.4 trillion yuan across the market in 2024. The problem is not the absence of cash flow; it is distribution order and purchase price. The premise is that shareholders rank behind national goals, the money they receive long fails to keep up with economic growth, and the price-difference part has no new money supporting it. (Theorems 2 and 5)
+**Why A-shares do not make money over the long term.** A-shares do pay dividends, about 2.4 trillion yuan across the market in 2024. The problem is not the absence of cash flow; it is distribution order and purchase price. The premise is that shareholders rank behind national goals, from the end of 2000 to the end of 2025 the Shanghai Composite roughly doubled while nominal GDP rose about 14 times, and the money shareholders receive long failed to keep up with economic growth, and the price-difference part has no new money supporting it. (Theorems 2 and 5)
 
-**Why diamonds were expensive, then fell.** Industrial diamonds cost only a few mao per carat, while a natural diamond ring easily costs thousands or tens of thousands of dollars; the difference was held up by the number and quality of the gift-giving group. After laboratories could make diamonds, supply changed and price began to fall. (Axiom 3, Theorem 3)
+**Why diamonds were expensive, then fell.** Lab-grown diamonds of the same quality cost a fraction of natural ones; the difference was held up by the number and quality of the gift-giving group. After laboratories could make diamonds, supply changed and price began to fall. (Axiom 3, Theorem 3)
 
 **Why the monkey stamp fell.** Issued in 1980 with a face value of 8 fen, it peaked above 12,000 yuan per stamp and later fell to a little over 3,000. The stamps did not decrease; the people who recognize them did, and number and quality fell together. (Theorem 3)
 
@@ -593,13 +593,13 @@ Before buying, ask only three questions:
 2. **What does this group recognize?** Use value or other value decides whether price has a floor. (Theorem 4)
 3. **Is this group growing or shrinking, and is supply increasing or decreasing?** Look at number and quality together; buy only when the group is growing and supply is not increasing. (Theorem 3)
 
-Before buying, also write down two things: the most this single position may lose, and which indicator falling to what level triggers a sale. If you cannot write them, halve the position.
+Before buying, also write down two things: the most this single position may lose, and which indicator falling to what level triggers a sale. If you cannot write them, do not buy.
 
 When selling, look at only one thing: is the taking group still growing, or has the exit line been reached? If reached, sell.
 
 ### Boundaries
 
-This system covers only investment aimed at making money; hedging, tax avoidance, and buying control are outside it. It explains direction, not price or timing. The number and quality of a consensus group can only be counted clearly afterward; beforehand, only the trend can be judged. It is not investment advice; if the judgment is wrong, the money lost is your own.
+This system covers only investment aimed at making money; hedging, tax avoidance, and buying control are outside it. It explains direction, not price or timing. The number and quality of a consensus group indicators can be tracked beforehand, but they lag and are incomplete; beforehand, only the trend can be judged. It is not investment advice; if the judgment is wrong, the money lost is your own.
 
 ### In One Sentence
 
