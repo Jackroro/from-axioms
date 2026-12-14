@@ -164,7 +164,7 @@ Premise: redemption is first-come, first-served, and holders know others may als
 
 **Inflation.** One side is the ledger: by Axiom 3, when IOUs spent grow faster than what can be consumed, prices tend to rise. IOUs saved and unspent have little effect. The other side is supply: by Axiom 2, disasters, reduced output, and supply cuts shrink what can be consumed; money does not increase, yet prices still rise.
 
-**Economic bubbles.** Price detaches from use value, and buying is mainly to resell to the next person. By Theorem 1, this chain lacks final consumption to support it; when new buyers decrease, prices easily collapse.
+**Economic bubbles.** Price detaches from objective value, and buying is mainly to resell to the next person. By Theorem 1, this chain lacks final consumption to support it; when new buyers decrease, prices easily collapse.
 
 **Unemployment.** Human time is the most finite resource. Unemployment is time not becoming consumption: demand is insufficient, or what people can do does not match what others want.
 

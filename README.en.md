@@ -418,7 +418,7 @@ Premise: redemption is first-come, first-served, and holders know others may als
 
 **Inflation.** One side is the ledger: by Axiom 3, when IOUs spent grow faster than what can be consumed, prices tend to rise. IOUs saved and unspent have little effect. The other side is supply: by Axiom 2, disasters, reduced output, and supply cuts shrink what can be consumed; money does not increase, yet prices still rise.
 
-**Economic bubbles.** Price detaches from use value, and buying is mainly to resell to the next person. By Theorem 1, this chain lacks final consumption to support it; when new buyers decrease, prices easily collapse.
+**Economic bubbles.** Price detaches from objective value, and buying is mainly to resell to the next person. By Theorem 1, this chain lacks final consumption to support it; when new buyers decrease, prices easily collapse.
 
 **Unemployment.** Human time is the most finite resource. Unemployment is time not becoming consumption: demand is insufficient, or what people can do does not match what others want.
 
@@ -513,16 +513,16 @@ Eggs are edible, but worthless to someone allergic to eggs. Diamonds can cut, ye
 
 > **Axiom 3: Consensus decides price, and consensus is decided by the number and quality of people.**
 
-Consensus includes use value and other value. Number is how many people recognize it. Quality is measured by things other than price: how much money this group has, how much they earn, how long they hold, and how far it can fall before they sell. Any group's consensus is consensus; the market does not judge whether a consensus is smart, it only counts heads and money.
+Value comes in two kinds: **value = objective value + subjective value.** Objective value meets physiological and safety needs; leaving them unmet damages the body or survival. Subjective value meets needs for belonging, esteem, cognition, beauty, and self-actualization; leaving them unmet mainly makes feelings worse. Both kinds can stack in the same thing. Value decides what people are willing to pay for, while unit price is also affected by supply: more supply lowers unit price, less supply raises it. Number is how many people recognize it. Quality is measured by things other than price: how much money this group has, how much they earn, how long they hold, and how far it can fall before they sell. Any group's consensus is consensus; the market does not judge whether a consensus is smart, it only counts heads and money.
 
 **Auxiliary premises** (not axioms; stated explicitly when a theorem depends on them):
 
 - Shareholders' place in the distribution order, share dilution, and purchase price together decide how much of the growth reaches shareholders (Theorem 5)
-- When use value is a large share and supply is limited, price has a floor (Theorem 4)
+- When objective value is a large share and supply is limited, price has a floor (Theorem 4)
 - Trading has costs; fees and taxes are deducted from the difference (Theorem 2)
 - The world is random; consensus changes (Theorem 3)
 - When supply is unchanged, consensus decides price; when supply changes, both count (Theorem 3)
-- When supply can increase without limit, even use value cannot hold price up (Theorem 4)
+- When supply can increase without limit, even objective value cannot hold price up (Theorem 4)
 
 ### 3 Theorems
 
@@ -542,12 +542,12 @@ By Axiom 3, when the people who recognize it become more numerous, richer, and h
 **Falsification condition:** supply is unchanged, the number and quality of the consensus group are unchanged, yet price changes greatly over the long term.
 
 **Theorem 4: The composition of consensus decides the floor of price.**
-When use value is a large share and supply is limited, people still need it after consensus disperses, so price has a floor; when other value is a large share, nothing remains after consensus disperses, and price can go to zero. Eggs have a floor, meme coins do not, and gold has both. When supply can increase without limit, even use value cannot hold price up, as with air and sand.
+When objective value is a large share and supply is limited, the need remains after consensus disperses, so price has a floor; when subjective value is a large share, nothing remains after consensus disperses, and price can go to zero. Eggs have a floor, meme coins do not, and gold has both. When supply can increase without limit, even objective value cannot hold price up, as with air and sand.
 
-**Falsification condition:** an asset based purely on other value keeps its price over the long term after its consensus has completely dispersed.
+**Falsification condition:** an asset based purely on subjective value keeps its price over the long term after its consensus has completely dispersed.
 
 **Theorem 5: Growth is not the same as making money.**
-Growth of a company or a country is an increase in use value; whether shareholders receive any of it depends on three checkable things: distribution order (who gets the profit first), share dilution (whether the share count grows), and purchase price (whether the growth is already in the price). A low place in the order, heavy dilution, or too high a purchase price, and the growth leaks away however fast it is.
+Growth of a company or a country is mainly an increase in objective value; whether shareholders receive any of it depends on three checkable things: distribution order (who gets the profit first), share dilution (whether the share count grows), and purchase price (whether the growth is already in the price). A low place in the order, heavy dilution, or too high a purchase price, and the growth leaks away however fast it is.
 
 **Falsification condition:** in a market where shareholders rank low in the distribution order, shareholders still receive returns in step with growth over the long term.
 
@@ -589,7 +589,7 @@ By Axiom 3, even a foolish consensus is consensus. It does not matter that you t
 Before buying, ask only three questions:
 
 1. **Who will pay me?** Someone who takes it off my hands, or the asset paying out itself. Answer with a specific group or specific cash flow; "the market will rise" does not count. (Axiom 2)
-2. **What does this group recognize?** Use value or other value decides whether price has a floor. (Theorem 4)
+2. **What does this group recognize?** Objective value or subjective value decides whether price has a floor. (Theorem 4)
 3. **Is this group growing or shrinking, and is supply increasing or decreasing?** Look at number and quality together; buy only when the group is growing and supply is not increasing. (Theorem 3)
 
 Before buying, also write down two things: the most this single position may lose, and which indicator falling to what level triggers a sale. If you cannot write them, do not buy.
